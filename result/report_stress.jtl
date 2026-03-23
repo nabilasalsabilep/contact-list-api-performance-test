@@ -1,0 +1,1920 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+1760186182290,5290,Transaction Controller,200,"Number of samples in transaction : 12, number of failing samples : 0",Stress Test 1-7,,true,,39748,7585,30,30,null,0,37,944
+1760186182291,1382,Log In User (POST),200,OK,Stress Test 1-7,text,true,,1259,278,10,10,https://thinking-tester-contact-list.herokuapp.com/users/login,1382,0,944
+1760186183674,283,Add Contact (POST),201,Created,Stress Test 1-7,text,true,,1092,885,11,11,https://thinking-tester-contact-list.herokuapp.com/contacts,283,0,0
+1760186183957,296,Get Contact By ID (GET),200,OK,Stress Test 1-7,text,true,,1087,693,17,17,https://thinking-tester-contact-list.herokuapp.com/contacts/68ea4f47e3178000156ad8b8,296,0,0
+1760186184254,551,Get Contact List (GET),200,OK,Stress Test 1-7,text,true,,28517,490,28,28,https://thinking-tester-contact-list.herokuapp.com/contacts,286,0,0
+1760186184805,341,Update Contact (PUT),200,OK,Stress Test 1-7,text,true,,1073,947,30,30,https://thinking-tester-contact-list.herokuapp.com/contacts/68ea4f47e3178000156ad8b8,341,0,0
+1760186185147,376,Partially Update Contact (PATCH),200,OK,Stress Test 1-7,text,true,,1065,650,30,30,https://thinking-tester-contact-list.herokuapp.com/contacts/68ea4f47e3178000156ad8b8,376,0,0
+1760186185523,409,Delete Contact (DELETE),200,OK,Stress Test 1-7,text,true,,750,653,30,30,https://thinking-tester-contact-list.herokuapp.com/contacts/68ea4f47e3178000156ad8b8,409,0,0
+1760186185936,459,Get User Profile (GET),200,OK,Stress Test 1-7,text,true,,850,490,30,30,https://thinking-tester-contact-list.herokuapp.com/users/me,459,0,0
+1760186186422,301,Add User (POST),201,Created,Stress Test 1-7,text,true,,1266,677,30,30,https://thinking-tester-contact-list.herokuapp.com/users,301,0,0
+1760186186724,315,Log In User with Random Email (POST),200,OK,Stress Test 1-7,text,true,,1263,456,30,30,https://thinking-tester-contact-list.herokuapp.com/users/login,314,0,0
+1760186187040,288,Update User (PATCH),200,OK,Stress Test 1-7,text,true,,873,739,30,30,https://thinking-tester-contact-list.herokuapp.com/users/me,288,0,0
+1760186187328,289,Delete User (DELETE),200,OK,Stress Test 1-7,,true,,653,627,30,30,https://thinking-tester-contact-list.herokuapp.com/users/me,289,0,0
+1760186182689,5112,Transaction Controller,200,"Number of samples in transaction : 12, number of failing samples : 0",Stress Test 1-3,,true,,39779,7602,30,30,null,0,8,818
+1760186182691,1296,Log In User (POST),200,OK,Stress Test 1-3,text,true,,1259,278,11,11,https://thinking-tester-contact-list.herokuapp.com/users/login,1296,0,818
+1760186183987,302,Add Contact (POST),201,Created,Stress Test 1-3,text,true,,1093,886,18,18,https://thinking-tester-contact-list.herokuapp.com/contacts,302,0,0
+1760186184290,284,Get Contact By ID (GET),200,OK,Stress Test 1-3,text,true,,1088,693,23,23,https://thinking-tester-contact-list.herokuapp.com/contacts/68ea4f48e3178000156ad8b9,283,0,0
+1760186184574,563,Get Contact List (GET),200,OK,Stress Test 1-3,text,true,,28517,490,30,30,https://thinking-tester-contact-list.herokuapp.com/contacts,291,0,0
+1760186185138,433,Update Contact (PUT),200,OK,Stress Test 1-3,text,true,,1085,963,30,30,https://thinking-tester-contact-list.herokuapp.com/contacts/68ea4f48e3178000156ad8b9,433,0,0
+1760186185571,362,Partially Update Contact (PATCH),200,OK,Stress Test 1-3,text,true,,1082,650,30,30,https://thinking-tester-contact-list.herokuapp.com/contacts/68ea4f48e3178000156ad8b9,362,0,0
+1760186185933,321,Delete Contact (DELETE),200,OK,Stress Test 1-3,text,true,,746,653,30,30,https://thinking-tester-contact-list.herokuapp.com/contacts/68ea4f48e3178000156ad8b9,320,0,0
+1760186186254,327,Get User Profile (GET),200,OK,Stress Test 1-3,text,true,,850,490,30,30,https://thinking-tester-contact-list.herokuapp.com/users/me,327,0,0
+1760186186583,331,Add User (POST),201,Created,Stress Test 1-3,text,true,,1266,677,30,30,https://thinking-tester-contact-list.herokuapp.com/users,331,0,0
+1760186186915,310,Log In User with Random Email (POST),200,OK,Stress Test 1-3,text,true,,1267,456,30,30,https://thinking-tester-contact-list.herokuapp.com/users/login,310,0,0
+1760186187226,299,Update User (PATCH),200,OK,Stress Test 1-3,text,true,,873,739,30,30,https://thinking-tester-contact-list.herokuapp.com/users/me,299,0,0
+1760186187525,284,Delete User (DELETE),200,OK,Stress Test 1-3,,true,,653,627,30,30,https://thinking-tester-contact-list.herokuapp.com/users/me,284,0,0
+1760186182490,5476,Transaction Controller,200,"Number of samples in transaction : 12, number of failing samples : 0",Stress Test 1-5,,true,,39786,7605,32,32,null,0,7,821
+1760186182491,1287,Log In User (POST),200,OK,Stress Test 1-5,text,true,,1259,278,10,10,https://thinking-tester-contact-list.herokuapp.com/users/login,1287,0,821
+1760186183779,344,Add Contact (POST),201,Created,Stress Test 1-5,text,true,,1093,886,14,14,https://thinking-tester-contact-list.herokuapp.com/contacts,344,0,0
+1760186184123,278,Get Contact By ID (GET),200,OK,Stress Test 1-5,text,true,,1088,693,20,20,https://thinking-tester-contact-list.herokuapp.com/contacts/68ea4f48f1979d0015b62813,278,0,0
+1760186184401,558,Get Contact List (GET),200,OK,Stress Test 1-5,text,true,,28517,490,30,30,https://thinking-tester-contact-list.herokuapp.com/contacts,299,0,0
+1760186184960,315,Update Contact (PUT),200,OK,Stress Test 1-5,text,true,,1088,966,30,30,https://thinking-tester-contact-list.herokuapp.com/contacts/68ea4f48f1979d0015b62813,315,0,0
+1760186185276,570,Partially Update Contact (PATCH),200,OK,Stress Test 1-5,text,true,,1086,650,30,30,https://thinking-tester-contact-list.herokuapp.com/contacts/68ea4f48f1979d0015b62813,570,0,0
+1760186185846,549,Delete Contact (DELETE),200,OK,Stress Test 1-5,text,true,,746,653,30,30,https://thinking-tester-contact-list.herokuapp.com/contacts/68ea4f48f1979d0015b62813,549,0,0
+1760186186395,327,Get User Profile (GET),200,OK,Stress Test 1-5,text,true,,850,490,30,30,https://thinking-tester-contact-list.herokuapp.com/users/me,327,0,0
+1760186186724,315,Add User (POST),201,Created,Stress Test 1-5,text,true,,1266,677,30,30,https://thinking-tester-contact-list.herokuapp.com/users,314,0,0
+1760186187039,319,Log In User with Random Email (POST),200,OK,Stress Test 1-5,text,true,,1267,456,30,30,https://thinking-tester-contact-list.herokuapp.com/users/login,319,0,0
+1760186187359,319,Update User (PATCH),200,OK,Stress Test 1-5,text,true,,873,739,30,30,https://thinking-tester-contact-list.herokuapp.com/users/me,319,0,0
+1760186187678,295,Delete User (DELETE),200,OK,Stress Test 1-5,,true,,653,627,32,32,https://thinking-tester-contact-list.herokuapp.com/users/me,295,0,0
+1760186182890,5295,Transaction Controller,200,"Number of samples in transaction : 12, number of failing samples : 0",Stress Test 1-1,,true,,39808,7613,39,39,null,0,6,847
+1760186182891,1232,Log In User (POST),200,OK,Stress Test 1-1,text,true,,1259,278,14,14,https://thinking-tester-contact-list.herokuapp.com/users/login,1232,0,847
+1760186184123,315,Add Contact (POST),201,Created,Stress Test 1-1,text,true,,1093,886,20,20,https://thinking-tester-contact-list.herokuapp.com/contacts,315,0,0
+1760186184438,300,Get Contact By ID (GET),200,OK,Stress Test 1-1,text,true,,1088,693,27,27,https://thinking-tester-contact-list.herokuapp.com/contacts/68ea4f48f1979d0015b62814,300,0,0
+1760186184738,565,Get Contact List (GET),200,OK,Stress Test 1-1,text,true,,28517,490,30,30,https://thinking-tester-contact-list.herokuapp.com/contacts,298,0,0
+1760186185304,360,Update Contact (PUT),200,OK,Stress Test 1-1,text,true,,1096,974,30,30,https://thinking-tester-contact-list.herokuapp.com/contacts/68ea4f48f1979d0015b62814,360,0,0
+1760186185664,650,Partially Update Contact (PATCH),200,OK,Stress Test 1-1,text,true,,1092,650,30,30,https://thinking-tester-contact-list.herokuapp.com/contacts/68ea4f48f1979d0015b62814,650,0,0
+1760186186314,324,Delete Contact (DELETE),200,OK,Stress Test 1-1,text,true,,746,653,30,30,https://thinking-tester-contact-list.herokuapp.com/contacts/68ea4f48f1979d0015b62814,324,0,0
+1760186186638,300,Get User Profile (GET),200,OK,Stress Test 1-1,text,true,,850,490,30,30,https://thinking-tester-contact-list.herokuapp.com/users/me,300,0,0
+1760186186940,327,Add User (POST),201,Created,Stress Test 1-1,text,true,,1270,677,30,30,https://thinking-tester-contact-list.herokuapp.com/users,327,0,0
+1760186187267,308,Log In User with Random Email (POST),200,OK,Stress Test 1-1,text,true,,1267,456,30,30,https://thinking-tester-contact-list.herokuapp.com/users/login,308,0,0
+1760186187576,324,Update User (PATCH),200,OK,Stress Test 1-1,text,true,,873,739,30,30,https://thinking-tester-contact-list.herokuapp.com/users/me,324,0,0
+1760186187901,290,Delete User (DELETE),200,OK,Stress Test 1-1,,true,,657,627,39,39,https://thinking-tester-contact-list.herokuapp.com/users/me,290,0,0
+1760186183988,5222,Transaction Controller,200,"Number of samples in transaction : 12, number of failing samples : 0",Stress Test 1-29,,true,,41526,7608,60,60,null,0,9,877
+1760186183988,1261,Log In User (POST),200,OK,Stress Test 1-29,text,true,,1255,278,30,30,https://thinking-tester-contact-list.herokuapp.com/users/login,1261,0,877
+1760186185250,484,Add Contact (POST),201,Created,Stress Test 1-29,text,true,,1091,888,30,30,https://thinking-tester-contact-list.herokuapp.com/contacts,484,0,0
+1760186185735,313,Get Contact By ID (GET),200,OK,Stress Test 1-29,text,true,,1086,693,30,30,https://thinking-tester-contact-list.herokuapp.com/contacts/68ea4f49e3178000156ad8c2,313,0,0
+1760186186049,589,Get Contact List (GET),200,OK,Stress Test 1-29,text,true,,30239,490,30,30,https://thinking-tester-contact-list.herokuapp.com/contacts,314,0,0
+1760186186639,330,Update Contact (PUT),200,OK,Stress Test 1-29,text,true,,1085,967,30,30,https://thinking-tester-contact-list.herokuapp.com/contacts/68ea4f49e3178000156ad8c2,330,0,0
+1760186186970,297,Partially Update Contact (PATCH),200,OK,Stress Test 1-29,text,true,,1087,650,30,30,https://thinking-tester-contact-list.herokuapp.com/contacts/68ea4f49e3178000156ad8c2,297,0,0
+1760186187267,308,Delete Contact (DELETE),200,OK,Stress Test 1-29,text,true,,750,653,30,30,https://thinking-tester-contact-list.herokuapp.com/contacts/68ea4f49e3178000156ad8c2,308,0,0
+1760186187576,324,Get User Profile (GET),200,OK,Stress Test 1-29,text,true,,854,490,30,30,https://thinking-tester-contact-list.herokuapp.com/users/me,324,0,0
+1760186187902,319,Add User (POST),201,Created,Stress Test 1-29,text,true,,1274,677,39,39,https://thinking-tester-contact-list.herokuapp.com/users,319,0,0
+1760186188221,302,Log In User with Random Email (POST),200,OK,Stress Test 1-29,text,true,,1271,456,49,49,https://thinking-tester-contact-list.herokuapp.com/users/login,302,0,0
+1760186188524,313,Update User (PATCH),200,OK,Stress Test 1-29,text,true,,877,739,58,58,https://thinking-tester-contact-list.herokuapp.com/users/me,313,0,0
+1760186188837,382,Delete User (DELETE),200,OK,Stress Test 1-29,,true,,657,627,60,60,https://thinking-tester-contact-list.herokuapp.com/users/me,382,0,0
+1760186184289,5333,Transaction Controller,200,"Number of samples in transaction : 12, number of failing samples : 0",Stress Test 1-23,,true,,41845,7599,60,60,null,0,7,847
+1760186184290,1233,Log In User (POST),200,OK,Stress Test 1-23,text,true,,1255,278,30,30,https://thinking-tester-contact-list.herokuapp.com/users/login,1233,0,847
+1760186185523,493,Add Contact (POST),201,Created,Stress Test 1-23,text,true,,1091,888,30,30,https://thinking-tester-contact-list.herokuapp.com/contacts,493,0,0
+1760186186017,297,Get Contact By ID (GET),200,OK,Stress Test 1-23,text,true,,1082,693,30,30,https://thinking-tester-contact-list.herokuapp.com/contacts/68ea4f49e3178000156ad8c6,297,0,0
+1760186186314,580,Get Contact List (GET),200,OK,Stress Test 1-23,text,true,,30581,490,30,30,https://thinking-tester-contact-list.herokuapp.com/contacts,294,0,0
+1760186186895,299,Update Contact (PUT),200,OK,Stress Test 1-23,text,true,,1080,958,30,30,https://thinking-tester-contact-list.herokuapp.com/contacts/68ea4f49e3178000156ad8c6,299,0,0
+1760186187195,306,Partially Update Contact (PATCH),200,OK,Stress Test 1-23,text,true,,1077,650,30,30,https://thinking-tester-contact-list.herokuapp.com/contacts/68ea4f49e3178000156ad8c6,305,0,0
+1760186187501,308,Delete Contact (DELETE),200,OK,Stress Test 1-23,text,true,,750,653,30,30,https://thinking-tester-contact-list.herokuapp.com/contacts/68ea4f49e3178000156ad8c6,308,0,0
+1760186187809,297,Get User Profile (GET),200,OK,Stress Test 1-23,text,true,,854,490,36,36,https://thinking-tester-contact-list.herokuapp.com/users/me,297,0,0
+1760186188108,324,Add User (POST),201,Created,Stress Test 1-23,text,true,,1274,677,46,46,https://thinking-tester-contact-list.herokuapp.com/users,324,0,0
+1760186188432,314,Log In User with Random Email (POST),200,OK,Stress Test 1-23,text,true,,1271,456,55,55,https://thinking-tester-contact-list.herokuapp.com/users/login,314,0,0
+1760186188746,345,Update User (PATCH),200,OK,Stress Test 1-23,text,true,,877,739,60,60,https://thinking-tester-contact-list.herokuapp.com/users/me,345,0,0
+1760186189092,537,Delete User (DELETE),200,OK,Stress Test 1-23,,true,,653,627,60,60,https://thinking-tester-contact-list.herokuapp.com/users/me,537,0,0
+1760186184038,6139,Transaction Controller,200,"Number of samples in transaction : 12, number of failing samples : 0",Stress Test 1-28,,true,,41860,7609,60,60,null,0,10,900
+1760186184038,1299,Log In User (POST),200,OK,Stress Test 1-28,text,true,,1255,278,30,30,https://thinking-tester-contact-list.herokuapp.com/users/login,1299,0,900
+1760186185338,595,Add Contact (POST),201,Created,Stress Test 1-28,text,true,,1093,890,30,30,https://thinking-tester-contact-list.herokuapp.com/contacts,595,0,0
+1760186185933,493,Get Contact By ID (GET),200,OK,Stress Test 1-28,text,true,,1084,693,30,30,https://thinking-tester-contact-list.herokuapp.com/contacts/68ea4f49e3178000156ad8c5,493,0,0
+1760186186427,639,Get Contact List (GET),200,OK,Stress Test 1-28,text,true,,30575,490,30,30,https://thinking-tester-contact-list.herokuapp.com/contacts,334,0,0
+1760186187066,328,Update Contact (PUT),200,OK,Stress Test 1-28,text,true,,1088,966,30,30,https://thinking-tester-contact-list.herokuapp.com/contacts/68ea4f49e3178000156ad8c5,327,0,0
+1760186187394,322,Partially Update Contact (PATCH),200,OK,Stress Test 1-28,text,true,,1086,650,30,30,https://thinking-tester-contact-list.herokuapp.com/contacts/68ea4f49e3178000156ad8c5,322,0,0
+1760186187717,318,Delete Contact (DELETE),200,OK,Stress Test 1-28,text,true,,750,653,34,34,https://thinking-tester-contact-list.herokuapp.com/contacts/68ea4f49e3178000156ad8c5,318,0,0
+1760186188036,327,Get User Profile (GET),200,OK,Stress Test 1-28,text,true,,858,490,44,44,https://thinking-tester-contact-list.herokuapp.com/users/me,327,0,0
+1760186188366,334,Add User (POST),201,Created,Stress Test 1-28,text,true,,1274,677,54,54,https://thinking-tester-contact-list.herokuapp.com/users,334,0,0
+1760186188701,390,Log In User with Random Email (POST),200,OK,Stress Test 1-28,text,true,,1271,456,60,60,https://thinking-tester-contact-list.herokuapp.com/users/login,390,0,0
+1760186189092,537,Update User (PATCH),200,OK,Stress Test 1-28,text,true,,873,739,60,60,https://thinking-tester-contact-list.herokuapp.com/users/me,537,0,0
+1760186189630,557,Delete User (DELETE),200,OK,Stress Test 1-28,,true,,653,627,60,60,https://thinking-tester-contact-list.herokuapp.com/users/me,557,0,0
+1760186184689,5560,Transaction Controller,200,"Number of samples in transaction : 12, number of failing samples : 0",Stress Test 1-15,,true,,41872,7618,60,60,null,0,6,855
+1760186184690,1242,Log In User (POST),200,OK,Stress Test 1-15,text,true,,1255,278,30,30,https://thinking-tester-contact-list.herokuapp.com/users/login,1242,0,855
+1760186185932,323,Add Contact (POST),201,Created,Stress Test 1-15,text,true,,1086,887,30,30,https://thinking-tester-contact-list.herokuapp.com/contacts,323,0,0
+1760186186255,326,Get Contact By ID (GET),200,OK,Stress Test 1-15,text,true,,1081,693,30,30,https://thinking-tester-contact-list.herokuapp.com/contacts/68ea4f4af1979d0015b6281b,326,0,0
+1760186186582,588,Get Contact List (GET),200,OK,Stress Test 1-15,text,true,,30575,490,30,30,https://thinking-tester-contact-list.herokuapp.com/contacts,327,0,0
+1760186187172,329,Update Contact (PUT),200,OK,Stress Test 1-15,text,true,,1096,974,30,30,https://thinking-tester-contact-list.herokuapp.com/contacts/68ea4f4af1979d0015b6281b,328,0,0
+1760186187501,308,Partially Update Contact (PATCH),200,OK,Stress Test 1-15,text,true,,1094,650,30,30,https://thinking-tester-contact-list.herokuapp.com/contacts/68ea4f4af1979d0015b6281b,308,0,0
+1760186187809,330,Delete Contact (DELETE),200,OK,Stress Test 1-15,text,true,,750,653,37,37,https://thinking-tester-contact-list.herokuapp.com/contacts/68ea4f4af1979d0015b6281b,330,0,0
+1760186188139,293,Get User Profile (GET),200,OK,Stress Test 1-15,text,true,,858,490,46,46,https://thinking-tester-contact-list.herokuapp.com/users/me,293,0,0
+1760186188433,346,Add User (POST),201,Created,Stress Test 1-15,text,true,,1276,679,56,56,https://thinking-tester-contact-list.herokuapp.com/users,346,0,0
+1760186188779,440,Log In User with Random Email (POST),200,OK,Stress Test 1-15,text,true,,1273,456,60,60,https://thinking-tester-contact-list.herokuapp.com/users/login,440,0,0
+1760186189219,620,Update User (PATCH),200,OK,Stress Test 1-15,text,true,,875,741,60,60,https://thinking-tester-contact-list.herokuapp.com/users/me,620,0,0
+1760186189840,415,Delete User (DELETE),200,OK,Stress Test 1-15,,true,,653,627,60,60,https://thinking-tester-contact-list.herokuapp.com/users/me,415,0,0
+1760186183938,6592,Transaction Controller,200,"Number of samples in transaction : 12, number of failing samples : 0",Stress Test 1-30,,true,,41875,7610,60,60,null,0,8,833
+1760186183938,1208,Log In User (POST),200,OK,Stress Test 1-30,text,true,,1259,278,30,30,https://thinking-tester-contact-list.herokuapp.com/users/login,1208,0,833
+1760186185147,465,Add Contact (POST),201,Created,Stress Test 1-30,text,true,,1091,888,30,30,https://thinking-tester-contact-list.herokuapp.com/contacts,465,0,0
+1760186185612,606,Get Contact By ID (GET),200,OK,Stress Test 1-30,text,true,,1086,693,30,30,https://thinking-tester-contact-list.herokuapp.com/contacts/68ea4f49e3178000156ad8bf,606,0,0
+1760186186218,893,Get Contact List (GET),200,OK,Stress Test 1-30,text,true,,30581,490,30,30,https://thinking-tester-contact-list.herokuapp.com/contacts,594,0,0
+1760186187113,330,Update Contact (PUT),200,OK,Stress Test 1-30,text,true,,1091,969,30,30,https://thinking-tester-contact-list.herokuapp.com/contacts/68ea4f49e3178000156ad8bf,330,0,0
+1760186187443,316,Partially Update Contact (PATCH),200,OK,Stress Test 1-30,text,true,,1088,650,30,30,https://thinking-tester-contact-list.herokuapp.com/contacts/68ea4f49e3178000156ad8bf,316,0,0
+1760186187759,320,Delete Contact (DELETE),200,OK,Stress Test 1-30,text,true,,750,653,35,35,https://thinking-tester-contact-list.herokuapp.com/contacts/68ea4f49e3178000156ad8bf,320,0,0
+1760186188080,324,Get User Profile (GET),200,OK,Stress Test 1-30,text,true,,858,490,45,45,https://thinking-tester-contact-list.herokuapp.com/users/me,324,0,0
+1760186188407,367,Add User (POST),201,Created,Stress Test 1-30,text,true,,1274,677,56,56,https://thinking-tester-contact-list.herokuapp.com/users,367,0,0
+1760186188774,445,Log In User with Random Email (POST),200,OK,Stress Test 1-30,text,true,,1271,456,60,60,https://thinking-tester-contact-list.herokuapp.com/users/login,445,0,0
+1760186189219,620,Update User (PATCH),200,OK,Stress Test 1-30,text,true,,873,739,60,60,https://thinking-tester-contact-list.herokuapp.com/users/me,620,0,0
+1760186189840,698,Delete User (DELETE),200,OK,Stress Test 1-30,,true,,653,627,60,60,https://thinking-tester-contact-list.herokuapp.com/users/me,698,0,0
+1760186184736,5847,Transaction Controller,200,"Number of samples in transaction : 12, number of failing samples : 0",Stress Test 1-14,,true,,41847,7603,60,60,null,0,8,854
+1760186184439,6149,Transaction Controller,200,"Number of samples in transaction : 12, number of failing samples : 0",Stress Test 1-20,,true,,41851,7607,60,60,null,0,3,832
+1760186184737,1396,Log In User (POST),200,OK,Stress Test 1-14,text,true,,1255,278,30,30,https://thinking-tester-contact-list.herokuapp.com/users/login,1396,0,854
+1760186184439,1225,Log In User (POST),200,OK,Stress Test 1-20,text,true,,1255,278,30,30,https://thinking-tester-contact-list.herokuapp.com/users/login,1225,0,832
+1760186186133,293,Add Contact (POST),201,Created,Stress Test 1-14,text,true,,1085,886,30,30,https://thinking-tester-contact-list.herokuapp.com/contacts,293,0,0
+1760186185664,650,Add Contact (POST),201,Created,Stress Test 1-20,text,true,,1093,890,30,30,https://thinking-tester-contact-list.herokuapp.com/contacts,650,0,0
+1760186186427,295,Get Contact By ID (GET),200,OK,Stress Test 1-14,text,true,,1080,693,30,30,https://thinking-tester-contact-list.herokuapp.com/contacts/68ea4f4af1979d0015b6281c,295,0,0
+1760186186314,292,Get Contact By ID (GET),200,OK,Stress Test 1-20,text,true,,1084,693,30,30,https://thinking-tester-contact-list.herokuapp.com/contacts/68ea4f4ae3178000156ad8cb,292,0,0
+1760186186723,605,Get Contact List (GET),200,OK,Stress Test 1-14,text,true,,30578,490,30,30,https://thinking-tester-contact-list.herokuapp.com/contacts,314,0,0
+1760186187329,288,Update Contact (PUT),200,OK,Stress Test 1-14,text,true,,1082,960,30,30,https://thinking-tester-contact-list.herokuapp.com/contacts/68ea4f4af1979d0015b6281c,288,0,0
+1760186187618,312,Partially Update Contact (PATCH),200,OK,Stress Test 1-14,text,true,,1082,650,31,31,https://thinking-tester-contact-list.herokuapp.com/contacts/68ea4f4af1979d0015b6281c,312,0,0
+1760186186607,587,Get Contact List (GET),200,OK,Stress Test 1-20,text,true,,30575,490,30,30,https://thinking-tester-contact-list.herokuapp.com/contacts,302,0,0
+1760186187931,290,Delete Contact (DELETE),200,OK,Stress Test 1-14,text,true,,754,653,39,39,https://thinking-tester-contact-list.herokuapp.com/contacts/68ea4f4af1979d0015b6281c,290,0,0
+1760186187195,306,Update Contact (PUT),200,OK,Stress Test 1-20,text,true,,1082,960,30,30,https://thinking-tester-contact-list.herokuapp.com/contacts/68ea4f4ae3178000156ad8cb,305,0,0
+1760186188221,302,Get User Profile (GET),200,OK,Stress Test 1-14,text,true,,858,490,49,49,https://thinking-tester-contact-list.herokuapp.com/users/me,302,0,0
+1760186187501,308,Partially Update Contact (PATCH),200,OK,Stress Test 1-20,text,true,,1081,650,30,30,https://thinking-tester-contact-list.herokuapp.com/contacts/68ea4f4ae3178000156ad8cb,308,0,0
+1760186188524,336,Add User (POST),201,Created,Stress Test 1-14,text,true,,1276,679,59,59,https://thinking-tester-contact-list.herokuapp.com/users,336,0,0
+1760186187809,330,Delete Contact (DELETE),200,OK,Stress Test 1-20,text,true,,750,653,37,37,https://thinking-tester-contact-list.herokuapp.com/contacts/68ea4f4ae3178000156ad8cb,330,0,0
+1760186188860,506,Log In User with Random Email (POST),200,OK,Stress Test 1-14,text,true,,1269,456,60,60,https://thinking-tester-contact-list.herokuapp.com/users/login,506,0,0
+1760186188139,335,Get User Profile (GET),200,OK,Stress Test 1-20,text,true,,858,490,47,47,https://thinking-tester-contact-list.herokuapp.com/users/me,335,0,0
+1760186188474,401,Add User (POST),201,Created,Stress Test 1-20,text,true,,1276,679,59,59,https://thinking-tester-contact-list.herokuapp.com/users,401,0,0
+1760186189366,747,Update User (PATCH),200,OK,Stress Test 1-14,text,true,,875,741,60,60,https://thinking-tester-contact-list.herokuapp.com/users/me,747,0,0
+1760186188875,491,Log In User with Random Email (POST),200,OK,Stress Test 1-20,text,true,,1269,456,60,60,https://thinking-tester-contact-list.herokuapp.com/users/login,491,0,0
+1760186190114,477,Delete User (DELETE),200,OK,Stress Test 1-14,,true,,653,627,60,60,https://thinking-tester-contact-list.herokuapp.com/users/me,477,0,0
+1760186189366,747,Update User (PATCH),200,OK,Stress Test 1-20,text,true,,875,741,60,60,https://thinking-tester-contact-list.herokuapp.com/users/me,747,0,0
+1760186190114,477,Delete User (DELETE),200,OK,Stress Test 1-20,,true,,653,627,60,60,https://thinking-tester-contact-list.herokuapp.com/users/me,477,0,0
+1760186184539,6178,Transaction Controller,200,"Number of samples in transaction : 12, number of failing samples : 0",Stress Test 1-18,,true,,41843,7601,60,60,null,0,7,798
+1760186184539,1307,Log In User (POST),200,OK,Stress Test 1-18,text,true,,1255,278,30,30,https://thinking-tester-contact-list.herokuapp.com/users/login,1307,0,798
+1760186185846,469,Add Contact (POST),201,Created,Stress Test 1-18,text,true,,1089,890,30,30,https://thinking-tester-contact-list.herokuapp.com/contacts,469,0,0
+1760186186315,323,Get Contact By ID (GET),200,OK,Stress Test 1-18,text,true,,1084,693,30,30,https://thinking-tester-contact-list.herokuapp.com/contacts/68ea4f4ae3178000156ad8cc,323,0,0
+1760186186638,587,Get Contact List (GET),200,OK,Stress Test 1-18,text,true,,30578,490,30,30,https://thinking-tester-contact-list.herokuapp.com/contacts,303,0,0
+1760186187226,299,Update Contact (PUT),200,OK,Stress Test 1-18,text,true,,1080,958,30,30,https://thinking-tester-contact-list.herokuapp.com/contacts/68ea4f4ae3178000156ad8cc,299,0,0
+1760186187525,285,Partially Update Contact (PATCH),200,OK,Stress Test 1-18,text,true,,1078,650,30,30,https://thinking-tester-contact-list.herokuapp.com/contacts/68ea4f4ae3178000156ad8cc,284,0,0
+1760186187810,296,Delete Contact (DELETE),200,OK,Stress Test 1-18,text,true,,750,653,36,36,https://thinking-tester-contact-list.herokuapp.com/contacts/68ea4f4ae3178000156ad8cc,296,0,0
+1760186188107,297,Get User Profile (GET),200,OK,Stress Test 1-18,text,true,,858,490,45,45,https://thinking-tester-contact-list.herokuapp.com/users/me,297,0,0
+1760186188408,338,Add User (POST),201,Created,Stress Test 1-18,text,true,,1274,677,55,55,https://thinking-tester-contact-list.herokuapp.com/users,338,0,0
+1760186188746,345,Log In User with Random Email (POST),200,OK,Stress Test 1-18,text,true,,1271,456,60,60,https://thinking-tester-contact-list.herokuapp.com/users/login,345,0,0
+1760186189092,718,Update User (PATCH),200,OK,Stress Test 1-18,text,true,,873,739,60,60,https://thinking-tester-contact-list.herokuapp.com/users/me,718,0,0
+1760186189810,914,Delete User (DELETE),200,OK,Stress Test 1-18,,true,,653,627,60,60,https://thinking-tester-contact-list.herokuapp.com/users/me,914,0,0
+1760186184888,5858,Transaction Controller,200,"Number of samples in transaction : 12, number of failing samples : 0",Stress Test 1-11,,true,,41840,7600,60,60,null,0,7,880
+1760186184889,1281,Log In User (POST),200,OK,Stress Test 1-11,text,true,,1255,278,30,30,https://thinking-tester-contact-list.herokuapp.com/users/login,1281,0,880
+1760186186171,327,Add Contact (POST),201,Created,Stress Test 1-11,text,true,,1089,890,30,30,https://thinking-tester-contact-list.herokuapp.com/contacts,327,0,0
+1760186186498,314,Get Contact By ID (GET),200,OK,Stress Test 1-11,text,true,,1084,693,30,30,https://thinking-tester-contact-list.herokuapp.com/contacts/68ea4f4af1979d0015b6281d,314,0,0
+1760186186812,641,Get Contact List (GET),200,OK,Stress Test 1-11,text,true,,30578,490,30,30,https://thinking-tester-contact-list.herokuapp.com/contacts,335,0,0
+1760186187454,305,Update Contact (PUT),200,OK,Stress Test 1-11,text,true,,1075,953,30,30,https://thinking-tester-contact-list.herokuapp.com/contacts/68ea4f4af1979d0015b6281d,305,0,0
+1760186187759,320,Partially Update Contact (PATCH),200,OK,Stress Test 1-11,text,true,,1074,650,35,35,https://thinking-tester-contact-list.herokuapp.com/contacts/68ea4f4af1979d0015b6281d,320,0,0
+1760186188080,324,Delete Contact (DELETE),200,OK,Stress Test 1-11,text,true,,754,653,45,45,https://thinking-tester-contact-list.herokuapp.com/contacts/68ea4f4af1979d0015b6281d,324,0,0
+1760186188405,374,Get User Profile (GET),200,OK,Stress Test 1-11,text,true,,858,490,56,56,https://thinking-tester-contact-list.herokuapp.com/users/me,374,0,0
+1760186188779,355,Add User (POST),201,Created,Stress Test 1-11,text,true,,1276,679,60,60,https://thinking-tester-contact-list.herokuapp.com/users,355,0,0
+1760186189134,496,Log In User with Random Email (POST),200,OK,Stress Test 1-11,text,true,,1269,456,60,60,https://thinking-tester-contact-list.herokuapp.com/users/login,496,0,0
+1760186189631,828,Update User (PATCH),200,OK,Stress Test 1-11,text,true,,875,741,60,60,https://thinking-tester-contact-list.herokuapp.com/users/me,828,0,0
+1760186190460,293,Delete User (DELETE),200,OK,Stress Test 1-11,,true,,653,627,60,60,https://thinking-tester-contact-list.herokuapp.com/users/me,293,0,0
+1760186184788,6480,Transaction Controller,200,"Number of samples in transaction : 12, number of failing samples : 0",Stress Test 1-13,,true,,41875,7615,60,60,null,0,4,886
+1760186184789,1606,Log In User (POST),200,OK,Stress Test 1-13,text,true,,1255,278,30,30,https://thinking-tester-contact-list.herokuapp.com/users/login,1606,0,886
+1760186186395,327,Add Contact (POST),201,Created,Stress Test 1-13,text,true,,1087,888,30,30,https://thinking-tester-contact-list.herokuapp.com/contacts,327,0,0
+1760186186723,343,Get Contact By ID (GET),200,OK,Stress Test 1-13,text,true,,1082,693,30,30,https://thinking-tester-contact-list.herokuapp.com/contacts/68ea4f4af1979d0015b6281e,342,0,0
+1760186187066,620,Get Contact List (GET),200,OK,Stress Test 1-13,text,true,,30574,490,30,30,https://thinking-tester-contact-list.herokuapp.com/contacts,326,0,0
+1760186187687,315,Update Contact (PUT),200,OK,Stress Test 1-13,text,true,,1092,970,33,33,https://thinking-tester-contact-list.herokuapp.com/contacts/68ea4f4af1979d0015b6281e,315,0,0
+1760186188002,315,Partially Update Contact (PATCH),200,OK,Stress Test 1-13,text,true,,1092,650,42,42,https://thinking-tester-contact-list.herokuapp.com/contacts/68ea4f4af1979d0015b6281e,315,0,0
+1760186188317,295,Delete Contact (DELETE),200,OK,Stress Test 1-13,text,true,,754,653,51,51,https://thinking-tester-contact-list.herokuapp.com/contacts/68ea4f4af1979d0015b6281e,295,0,0
+1760186188612,327,Get User Profile (GET),200,OK,Stress Test 1-13,text,true,,858,490,60,60,https://thinking-tester-contact-list.herokuapp.com/users/me,327,0,0
+1760186188940,572,Add User (POST),201,Created,Stress Test 1-13,text,true,,1272,679,60,60,https://thinking-tester-contact-list.herokuapp.com/users,572,0,0
+1760186189512,1134,Log In User with Random Email (POST),200,OK,Stress Test 1-13,text,true,,1269,456,60,60,https://thinking-tester-contact-list.herokuapp.com/users/login,1134,0,0
+1760186190646,323,Update User (PATCH),200,OK,Stress Test 1-13,text,true,,875,741,60,60,https://thinking-tester-contact-list.herokuapp.com/users/me,323,0,0
+1760186190969,303,Delete User (DELETE),200,OK,Stress Test 1-13,,true,,665,627,60,60,https://thinking-tester-contact-list.herokuapp.com/users/me,303,0,0
+1760186190538,1492,Transaction Controller,201,,Stress Test 1-30,,true,,2367,1163,60,60,null,0,0,0
+1760186190539,1213,Log In User (POST),200,OK,Stress Test 1-30,text,true,,1267,278,60,60,https://thinking-tester-contact-list.herokuapp.com/users/login,1213,0,841
+1760186191752,278,Add Contact (POST),201,Created,Stress Test 1-30,text,true,,1100,885,60,60,https://thinking-tester-contact-list.herokuapp.com/contacts,278,0,0
+1760186190188,1969,Transaction Controller,200,,Stress Test 1-28,,true,,3452,1857,59,59,null,0,0,0
+1760186190189,1282,Log In User (POST),200,OK,Stress Test 1-28,text,true,,1267,278,60,60,https://thinking-tester-contact-list.herokuapp.com/users/login,1282,0,864
+1760186191472,386,Add Contact (POST),201,Created,Stress Test 1-28,text,true,,1101,886,60,60,https://thinking-tester-contact-list.herokuapp.com/contacts,386,0,0
+1760186191858,299,Get Contact By ID (GET),200,OK,Stress Test 1-28,text,true,,1084,693,59,59,https://thinking-tester-contact-list.herokuapp.com/contacts/68ea4f4fe3178000156ad8fb,299,0,0
+1760186189219,2972,Transaction Controller,200,,Stress Test 1-29,,true,,35119,3331,58,58,null,0,0,0
+1760186189221,1473,Log In User (POST),200,OK,Stress Test 1-29,text,true,,1255,278,60,60,https://thinking-tester-contact-list.herokuapp.com/users/login,1473,0,860
+1760186190694,303,Add Contact (POST),201,Created,Stress Test 1-29,text,true,,1093,890,60,60,https://thinking-tester-contact-list.herokuapp.com/contacts,302,0,0
+1760186190997,302,Get Contact By ID (GET),200,OK,Stress Test 1-29,text,true,,1100,693,60,60,https://thinking-tester-contact-list.herokuapp.com/contacts/68ea4f4ef1979d0015b62849,302,0,0
+1760186191300,592,Get Contact List (GET),200,OK,Stress Test 1-29,text,true,,30569,490,60,60,https://thinking-tester-contact-list.herokuapp.com/contacts,305,0,0
+1760186191893,298,Update Contact (PUT),200,OK,Stress Test 1-29,text,true,,1102,980,58,58,https://thinking-tester-contact-list.herokuapp.com/contacts/68ea4f4ef1979d0015b62849,298,0,0
+1760186189630,2699,Transaction Controller,200,,Stress Test 1-23,,true,,35106,3309,57,57,null,0,0,0
+1760186189631,1214,Log In User (POST),200,OK,Stress Test 1-23,text,true,,1255,278,60,60,https://thinking-tester-contact-list.herokuapp.com/users/login,1214,0,842
+1760186190845,289,Add Contact (POST),201,Created,Stress Test 1-23,text,true,,1105,890,60,60,https://thinking-tester-contact-list.herokuapp.com/contacts,289,0,0
+1760186191135,308,Get Contact By ID (GET),200,OK,Stress Test 1-23,text,true,,1100,693,60,60,https://thinking-tester-contact-list.herokuapp.com/contacts/68ea4f4ff1979d0015b6284a,308,0,0
+1760186191443,587,Get Contact List (GET),200,OK,Stress Test 1-23,text,true,,30566,490,60,60,https://thinking-tester-contact-list.herokuapp.com/contacts,309,0,0
+1760186192030,299,Update Contact (PUT),200,OK,Stress Test 1-23,text,true,,1080,958,57,57,https://thinking-tester-contact-list.herokuapp.com/contacts/68ea4f4ff1979d0015b6284a,299,0,0
+1760186190592,1969,Transaction Controller,200,,Stress Test 1-20,,true,,3448,1861,56,56,null,0,0,0
+1760186190725,1836,Transaction Controller,200,,Stress Test 1-18,,true,,3444,1859,56,56,null,0,0,0
+1760186190592,1266,Log In User (POST),200,OK,Stress Test 1-20,text,true,,1267,278,60,60,https://thinking-tester-contact-list.herokuapp.com/users/login,1266,0,867
+1760186190725,1240,Log In User (POST),200,OK,Stress Test 1-18,text,true,,1267,278,60,60,https://thinking-tester-contact-list.herokuapp.com/users/login,1240,0,843
+1760186191858,299,Add Contact (POST),201,Created,Stress Test 1-20,text,true,,1093,890,59,59,https://thinking-tester-contact-list.herokuapp.com/contacts,299,0,0
+1760186191965,303,Add Contact (POST),201,Created,Stress Test 1-18,text,true,,1091,888,57,57,https://thinking-tester-contact-list.herokuapp.com/contacts,303,0,0
+1760186192157,404,Get Contact By ID (GET),200,OK,Stress Test 1-20,text,true,,1088,693,56,56,https://thinking-tester-contact-list.herokuapp.com/contacts/68ea4f50f1979d0015b62851,404,0,0
+1760186192269,292,Get Contact By ID (GET),200,OK,Stress Test 1-18,text,true,,1086,693,56,56,https://thinking-tester-contact-list.herokuapp.com/contacts/68ea4f50f1979d0015b62852,292,0,0
+1760186190592,2189,Transaction Controller,401,,Stress Test 1-14,,false,,3030,1382,54,54,null,0,0,0
+1760186190592,1266,Log In User (POST),401,Unauthorized,Stress Test 1-14,,false,"Test failed: code expected to equal /
+
+****** received  : [[[401]]]
+
+****** comparison: [[[200]]]
+
+/",675,278,60,60,https://thinking-tester-contact-list.herokuapp.com/users/login,1266,0,867
+1760186191858,299,Add Contact (POST),401,Unauthorized,Stress Test 1-14,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",785,573,59,59,https://thinking-tester-contact-list.herokuapp.com/contacts,299,0,0
+1760186192158,324,Get Contact By ID (GET),401,Unauthorized,Stress Test 1-14,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[401]]]
+
+****** comparison: [[[200]]]
+
+/",785,355,56,56,https://thinking-tester-contact-list.herokuapp.com/contacts/,324,0,0
+1760186192482,299,Get Contact List (GET),401,Unauthorized,Stress Test 1-14,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[401]]]
+
+****** comparison: [[[200]]]
+
+/",785,176,54,54,https://thinking-tester-contact-list.herokuapp.com/contacts,299,0,0
+1760186187921,5077,Transaction Controller,200,,Stress Test 1-60,,true,,39654,6228,53,53,null,0,0,0
+1760186187922,1244,Log In User (POST),200,OK,Stress Test 1-60,text,true,,1259,278,60,60,https://thinking-tester-contact-list.herokuapp.com/users/login,1244,0,840
+1760186189167,586,Add Contact (POST),201,Created,Stress Test 1-60,text,true,,1089,886,60,60,https://thinking-tester-contact-list.herokuapp.com/contacts,586,0,0
+1760186189754,756,Get Contact By ID (GET),200,OK,Stress Test 1-60,text,true,,1084,693,60,60,https://thinking-tester-contact-list.herokuapp.com/contacts/68ea4f4de3178000156ad8e7,756,0,0
+1760186190511,623,Get Contact List (GET),200,OK,Stress Test 1-60,text,true,,29893,490,60,60,https://thinking-tester-contact-list.herokuapp.com/contacts,334,0,0
+1760186191135,308,Update Contact (PUT),200,OK,Stress Test 1-60,text,true,,1087,953,60,60,https://thinking-tester-contact-list.herokuapp.com/contacts/68ea4f4de3178000156ad8e7,308,0,0
+1760186191443,334,Partially Update Contact (PATCH),200,OK,Stress Test 1-60,text,true,,1085,650,60,60,https://thinking-tester-contact-list.herokuapp.com/contacts/68ea4f4de3178000156ad8e7,334,0,0
+1760186191778,304,Delete Contact (DELETE),200,OK,Stress Test 1-60,text,true,,762,653,59,59,https://thinking-tester-contact-list.herokuapp.com/contacts/68ea4f4de3178000156ad8e7,304,0,0
+1760186192082,288,Get User Profile (GET),200,OK,Stress Test 1-60,text,true,,854,490,56,56,https://thinking-tester-contact-list.herokuapp.com/users/me,288,0,0
+1760186192372,314,Add User (POST),201,Created,Stress Test 1-60,text,true,,1272,679,54,54,https://thinking-tester-contact-list.herokuapp.com/users,314,0,0
+1760186192687,311,Log In User with Random Email (POST),200,OK,Stress Test 1-60,text,true,,1269,456,53,53,https://thinking-tester-contact-list.herokuapp.com/users/login,311,0,0
+1760186191273,1810,Transaction Controller,200,,Stress Test 1-13,,true,,3436,1861,52,52,null,0,0,0
+1760186191274,1209,Log In User (POST),200,OK,Stress Test 1-13,text,true,,1255,278,56,56,https://thinking-tester-contact-list.herokuapp.com/users/login,1209,0,836
+1760186192483,298,Add Contact (POST),201,Created,Stress Test 1-13,text,true,,1093,890,54,54,https://thinking-tester-contact-list.herokuapp.com/contacts,298,0,0
+1760186192781,302,Get Contact By ID (GET),200,OK,Stress Test 1-13,text,true,,1088,693,52,52,https://thinking-tester-contact-list.herokuapp.com/contacts/68ea4f50f1979d0015b62856,302,0,0
+1760186188122,5104,Transaction Controller,200,,Stress Test 1-54,,true,,40568,6993,51,51,null,0,0,0
+1760186188123,1192,Log In User (POST),200,OK,Stress Test 1-54,text,true,,1255,278,60,60,https://thinking-tester-contact-list.herokuapp.com/users/login,1192,0,816
+1760186189315,576,Add Contact (POST),201,Created,Stress Test 1-54,text,true,,1093,890,60,60,https://thinking-tester-contact-list.herokuapp.com/contacts,576,0,0
+1760186189891,472,Get Contact By ID (GET),200,OK,Stress Test 1-54,text,true,,1088,693,60,60,https://thinking-tester-contact-list.herokuapp.com/contacts/68ea4f4df1979d0015b62840,472,0,0
+1760186190363,555,Get Contact List (GET),200,OK,Stress Test 1-54,text,true,,29893,490,60,60,https://thinking-tester-contact-list.herokuapp.com/contacts,280,0,0
+1760186190919,293,Update Contact (PUT),200,OK,Stress Test 1-54,text,true,,1107,973,60,60,https://thinking-tester-contact-list.herokuapp.com/contacts/68ea4f4df1979d0015b62840,293,0,0
+1760186191213,299,Partially Update Contact (PATCH),200,OK,Stress Test 1-54,text,true,,1104,650,60,60,https://thinking-tester-contact-list.herokuapp.com/contacts/68ea4f4df1979d0015b62840,299,0,0
+1760186191512,380,Delete Contact (DELETE),200,OK,Stress Test 1-54,text,true,,762,653,60,60,https://thinking-tester-contact-list.herokuapp.com/contacts/68ea4f4df1979d0015b62840,380,0,0
+1760186191893,298,Get User Profile (GET),200,OK,Stress Test 1-54,text,true,,854,490,58,58,https://thinking-tester-contact-list.herokuapp.com/users/me,298,0,0
+1760186192193,368,Add User (POST),201,Created,Stress Test 1-54,text,true,,1272,679,56,56,https://thinking-tester-contact-list.herokuapp.com/users,368,0,0
+1760186192561,322,Log In User with Random Email (POST),200,OK,Stress Test 1-54,text,true,,1269,456,53,53,https://thinking-tester-contact-list.herokuapp.com/users/login,322,0,0
+1760186192884,342,Update User (PATCH),200,OK,Stress Test 1-54,text,true,,871,741,51,51,https://thinking-tester-contact-list.herokuapp.com/users/me,342,0,0
+1760186188155,5079,Transaction Controller,201,,Stress Test 1-53,,true,,39107,5799,50,50,null,0,0,0
+1760186188156,1315,Log In User (POST),200,OK,Stress Test 1-53,text,true,,1255,278,60,60,https://thinking-tester-contact-list.herokuapp.com/users/login,1315,0,925
+1760186189471,1120,Add Contact (POST),201,Created,Stress Test 1-53,text,true,,1093,890,60,60,https://thinking-tester-contact-list.herokuapp.com/contacts,1120,0,0
+1760186190592,301,Get Contact By ID (GET),200,OK,Stress Test 1-53,text,true,,1088,693,60,60,https://thinking-tester-contact-list.herokuapp.com/contacts/68ea4f4ee3178000156ad8f4,301,0,0
+1760186190894,618,Get Contact List (GET),200,OK,Stress Test 1-53,text,true,,30593,490,60,60,https://thinking-tester-contact-list.herokuapp.com/contacts,318,0,0
+1760186191512,346,Update Contact (PUT),200,OK,Stress Test 1-53,text,true,,1110,976,60,60,https://thinking-tester-contact-list.herokuapp.com/contacts/68ea4f4ee3178000156ad8f4,346,0,0
+1760186191858,333,Partially Update Contact (PATCH),200,OK,Stress Test 1-53,text,true,,1096,650,58,58,https://thinking-tester-contact-list.herokuapp.com/contacts/68ea4f4ee3178000156ad8f4,333,0,0
+1760186192192,321,Delete Contact (DELETE),200,OK,Stress Test 1-53,text,true,,750,653,56,56,https://thinking-tester-contact-list.herokuapp.com/contacts/68ea4f4ee3178000156ad8f4,321,0,0
+1760186192513,358,Get User Profile (GET),200,OK,Stress Test 1-53,text,true,,854,490,53,53,https://thinking-tester-contact-list.herokuapp.com/users/me,358,0,0
+1760186192873,361,Add User (POST),201,Created,Stress Test 1-53,text,true,,1268,679,50,50,https://thinking-tester-contact-list.herokuapp.com/users,361,0,0
+1760186188321,5143,Transaction Controller,200,,Stress Test 1-48,,true,,40350,6236,49,49,null,0,0,0
+1760186188321,1463,Log In User (POST),200,OK,Stress Test 1-48,text,true,,1255,278,60,60,https://thinking-tester-contact-list.herokuapp.com/users/login,1463,0,860
+1760186189784,754,Add Contact (POST),201,Created,Stress Test 1-48,text,true,,1091,888,60,60,https://thinking-tester-contact-list.herokuapp.com/contacts,754,0,0
+1760186190538,329,Get Contact By ID (GET),200,OK,Stress Test 1-48,text,true,,1086,693,60,60,https://thinking-tester-contact-list.herokuapp.com/contacts/68ea4f4ee3178000156ad8f2,329,0,0
+1760186190868,576,Get Contact List (GET),200,OK,Stress Test 1-48,text,true,,30593,490,60,60,https://thinking-tester-contact-list.herokuapp.com/contacts,576,0,0
+1760186191445,369,Update Contact (PUT),200,OK,Stress Test 1-48,text,true,,1093,959,60,60,https://thinking-tester-contact-list.herokuapp.com/contacts/68ea4f4ee3178000156ad8f2,369,0,0
+1760186191815,313,Partially Update Contact (PATCH),200,OK,Stress Test 1-48,text,true,,1091,650,59,59,https://thinking-tester-contact-list.herokuapp.com/contacts/68ea4f4ee3178000156ad8f2,313,0,0
+1760186192129,353,Delete Contact (DELETE),200,OK,Stress Test 1-48,text,true,,750,653,56,56,https://thinking-tester-contact-list.herokuapp.com/contacts/68ea4f4ee3178000156ad8f2,353,0,0
+1760186192482,331,Get User Profile (GET),200,OK,Stress Test 1-48,text,true,,854,490,53,53,https://thinking-tester-contact-list.herokuapp.com/users/me,331,0,0
+1760186192815,326,Add User (POST),201,Created,Stress Test 1-48,text,true,,1272,679,51,51,https://thinking-tester-contact-list.herokuapp.com/users,325,0,0
+1760186193141,323,Log In User with Random Email (POST),200,OK,Stress Test 1-48,text,true,,1265,456,49,49,https://thinking-tester-contact-list.herokuapp.com/users/login,323,0,0
+1760186187618,5911,Transaction Controller,200,,Stress Test 1-7,,true,,40508,6968,48,48,null,0,0,0
+1760186187620,1278,Log In User (POST),200,OK,Stress Test 1-7,text,true,,1259,278,60,60,https://thinking-tester-contact-list.herokuapp.com/users/login,1278,0,838
+1760186188898,468,Add Contact (POST),201,Created,Stress Test 1-7,text,true,,1091,888,60,60,https://thinking-tester-contact-list.herokuapp.com/contacts,468,0,0
+1760186189366,1200,Get Contact By ID (GET),200,OK,Stress Test 1-7,text,true,,1086,693,60,60,https://thinking-tester-contact-list.herokuapp.com/contacts/68ea4f4de3178000156ad8e0,1200,0,0
+1760186190566,584,Get Contact List (GET),200,OK,Stress Test 1-7,text,true,,29893,490,60,60,https://thinking-tester-contact-list.herokuapp.com/contacts,568,0,0
+1760186191152,319,Update Contact (PUT),200,OK,Stress Test 1-7,text,true,,1084,950,60,60,https://thinking-tester-contact-list.herokuapp.com/contacts/68ea4f4de3178000156ad8e0,319,0,0
+1760186191472,386,Partially Update Contact (PATCH),200,OK,Stress Test 1-7,text,true,,1083,650,60,60,https://thinking-tester-contact-list.herokuapp.com/contacts/68ea4f4de3178000156ad8e0,386,0,0
+1760186191858,300,Delete Contact (DELETE),200,OK,Stress Test 1-7,text,true,,750,653,59,59,https://thinking-tester-contact-list.herokuapp.com/contacts/68ea4f4de3178000156ad8e0,300,0,0
+1760186192158,403,Get User Profile (GET),200,OK,Stress Test 1-7,text,true,,854,490,56,56,https://thinking-tester-contact-list.herokuapp.com/users/me,403,0,0
+1760186192562,309,Add User (POST),201,Created,Stress Test 1-7,text,true,,1272,679,53,53,https://thinking-tester-contact-list.herokuapp.com/users,309,0,0
+1760186192872,326,Log In User with Random Email (POST),200,OK,Stress Test 1-7,text,true,,1265,456,51,51,https://thinking-tester-contact-list.herokuapp.com/users/login,326,0,0
+1760186193199,330,Update User (PATCH),200,OK,Stress Test 1-7,text,true,,871,741,48,48,https://thinking-tester-contact-list.herokuapp.com/users/me,330,0,0
+1760186188553,5062,Transaction Controller,200,,Stress Test 1-41,,true,,40868,6979,47,47,null,0,0,0
+1760186188554,1495,Log In User (POST),200,OK,Stress Test 1-41,text,true,,1255,278,60,60,https://thinking-tester-contact-list.herokuapp.com/users/login,1495,0,875
+1760186190049,359,Add Contact (POST),201,Created,Stress Test 1-41,text,true,,1091,888,60,60,https://thinking-tester-contact-list.herokuapp.com/contacts,359,0,0
+1760186190409,315,Get Contact By ID (GET),200,OK,Stress Test 1-41,text,true,,1086,693,60,60,https://thinking-tester-contact-list.herokuapp.com/contacts/68ea4f4ef1979d0015b62848,315,0,0
+1760186190725,574,Get Contact List (GET),200,OK,Stress Test 1-41,text,true,,30237,490,60,60,https://thinking-tester-contact-list.herokuapp.com/contacts,293,0,0
+1760186191300,305,Update Contact (PUT),200,OK,Stress Test 1-41,text,true,,1095,961,60,60,https://thinking-tester-contact-list.herokuapp.com/contacts/68ea4f4ef1979d0015b62848,305,0,0
+1760186191606,359,Partially Update Contact (PATCH),200,OK,Stress Test 1-41,text,true,,1092,650,60,60,https://thinking-tester-contact-list.herokuapp.com/contacts/68ea4f4ef1979d0015b62848,359,0,0
+1760186191965,303,Delete Contact (DELETE),200,OK,Stress Test 1-41,text,true,,750,653,57,57,https://thinking-tester-contact-list.herokuapp.com/contacts/68ea4f4ef1979d0015b62848,303,0,0
+1760186192269,328,Get User Profile (GET),200,OK,Stress Test 1-41,text,true,,854,490,54,54,https://thinking-tester-contact-list.herokuapp.com/users/me,328,0,0
+1760186192597,348,Add User (POST),201,Created,Stress Test 1-41,text,true,,1272,679,53,53,https://thinking-tester-contact-list.herokuapp.com/users,348,0,0
+1760186192946,324,Log In User with Random Email (POST),200,OK,Stress Test 1-41,text,true,,1265,456,49,49,https://thinking-tester-contact-list.herokuapp.com/users/login,324,0,0
+1760186193271,344,Update User (PATCH),200,OK,Stress Test 1-41,text,true,,871,741,47,47,https://thinking-tester-contact-list.herokuapp.com/users/me,344,0,0
+1760186187809,6014,Transaction Controller,200,,Stress Test 1-3,,true,,41176,7604,46,46,null,0,0,0
+1760186187811,1225,Log In User (POST),200,OK,Stress Test 1-3,text,true,,1259,278,60,60,https://thinking-tester-contact-list.herokuapp.com/users/login,1225,0,836
+1760186189036,774,Add Contact (POST),201,Created,Stress Test 1-3,text,true,,1091,888,60,60,https://thinking-tester-contact-list.herokuapp.com/contacts,774,0,0
+1760186189810,756,Get Contact By ID (GET),200,OK,Stress Test 1-3,text,true,,1086,693,60,60,https://thinking-tester-contact-list.herokuapp.com/contacts/68ea4f4de3178000156ad8e8,756,0,0
+1760186190566,585,Get Contact List (GET),200,OK,Stress Test 1-3,text,true,,29893,490,60,60,https://thinking-tester-contact-list.herokuapp.com/contacts,302,0,0
+1760186191152,320,Update Contact (PUT),200,OK,Stress Test 1-3,text,true,,1093,959,60,60,https://thinking-tester-contact-list.herokuapp.com/contacts/68ea4f4de3178000156ad8e8,320,0,0
+1760186191472,386,Partially Update Contact (PATCH),200,OK,Stress Test 1-3,text,true,,1093,650,60,60,https://thinking-tester-contact-list.herokuapp.com/contacts/68ea4f4de3178000156ad8e8,386,0,0
+1760186191858,299,Delete Contact (DELETE),200,OK,Stress Test 1-3,text,true,,750,653,59,59,https://thinking-tester-contact-list.herokuapp.com/contacts/68ea4f4de3178000156ad8e8,299,0,0
+1760186192157,356,Get User Profile (GET),200,OK,Stress Test 1-3,text,true,,854,490,56,56,https://thinking-tester-contact-list.herokuapp.com/users/me,356,0,0
+1760186192514,369,Add User (POST),201,Created,Stress Test 1-3,text,true,,1272,679,53,53,https://thinking-tester-contact-list.herokuapp.com/users,369,0,0
+1760186192884,314,Log In User with Random Email (POST),200,OK,Stress Test 1-3,text,true,,1265,456,51,51,https://thinking-tester-contact-list.herokuapp.com/users/login,314,0,0
+1760186193199,330,Update User (PATCH),200,OK,Stress Test 1-3,text,true,,871,741,48,48,https://thinking-tester-contact-list.herokuapp.com/users/me,330,0,0
+1760186193529,294,Delete User (DELETE),200,OK,Stress Test 1-3,,true,,649,627,46,46,https://thinking-tester-contact-list.herokuapp.com/users/me,294,0,0
+1760186188719,5228,Transaction Controller,200,,Stress Test 1-36,,true,,41201,6972,45,45,null,0,0,0
+1760186188720,1563,Log In User (POST),200,OK,Stress Test 1-36,text,true,,1255,278,60,60,https://thinking-tester-contact-list.herokuapp.com/users/login,1563,0,896
+1760186190284,410,Add Contact (POST),201,Created,Stress Test 1-36,text,true,,1092,889,60,60,https://thinking-tester-contact-list.herokuapp.com/contacts,410,0,0
+1760186190694,303,Get Contact By ID (GET),200,OK,Stress Test 1-36,text,true,,1087,693,60,60,https://thinking-tester-contact-list.herokuapp.com/contacts/68ea4f4ee3178000156ad8f7,303,0,0
+1760186190997,631,Get Contact List (GET),200,OK,Stress Test 1-36,text,true,,30600,490,60,60,https://thinking-tester-contact-list.herokuapp.com/contacts,328,0,0
+1760186191629,370,Update Contact (PUT),200,OK,Stress Test 1-36,text,true,,1087,953,60,60,https://thinking-tester-contact-list.herokuapp.com/contacts/68ea4f4ee3178000156ad8f7,370,0,0
+1760186191999,300,Partially Update Contact (PATCH),200,OK,Stress Test 1-36,text,true,,1072,650,57,57,https://thinking-tester-contact-list.herokuapp.com/contacts/68ea4f4ee3178000156ad8f7,300,0,0
+1760186192300,327,Delete Contact (DELETE),200,OK,Stress Test 1-36,text,true,,750,653,54,54,https://thinking-tester-contact-list.herokuapp.com/contacts/68ea4f4ee3178000156ad8f7,327,0,0
+1760186192628,316,Get User Profile (GET),200,OK,Stress Test 1-36,text,true,,854,490,53,53,https://thinking-tester-contact-list.herokuapp.com/users/me,316,0,0
+1760186192946,324,Add User (POST),201,Created,Stress Test 1-36,text,true,,1268,679,49,49,https://thinking-tester-contact-list.herokuapp.com/users,324,0,0
+1760186193271,347,Log In User with Random Email (POST),200,OK,Stress Test 1-36,text,true,,1265,456,46,46,https://thinking-tester-contact-list.herokuapp.com/users/login,347,0,0
+1760186193619,328,Update User (PATCH),200,OK,Stress Test 1-36,text,true,,871,741,45,45,https://thinking-tester-contact-list.herokuapp.com/users/me,328,0,0
+1760186181988,32817,Transaction Controller,401,,Stress Test 1-10,,false,,4329,1942,44,44,null,0,0,0
+1760186181991,1682,Log In User (POST),401,Unauthorized,Stress Test 1-10,,false,"Test failed: code expected to equal /
+
+****** received  : [[[401]]]
+
+****** comparison: [[[200]]]
+
+/",667,278,10,10,https://thinking-tester-contact-list.herokuapp.com/users/login,1682,0,1251
+1760186183674,277,Add Contact (POST),401,Unauthorized,Stress Test 1-10,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",789,572,11,11,https://thinking-tester-contact-list.herokuapp.com/contacts,277,0,0
+1760186183952,269,Get Contact By ID (GET),401,Unauthorized,Stress Test 1-10,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[401]]]
+
+****** comparison: [[[200]]]
+
+/",789,355,16,16,https://thinking-tester-contact-list.herokuapp.com/contacts/,269,0,0
+1760186184221,260,Get Contact List (GET),401,Unauthorized,Stress Test 1-10,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[401]]]
+
+****** comparison: [[[200]]]
+
+/",789,176,21,21,https://thinking-tester-contact-list.herokuapp.com/contacts,260,0,0
+1760186184481,30324,Update Contact (PUT),503,Service Unavailable,Stress Test 1-10,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[503]]]
+
+****** comparison: [[[200]]]
+
+/",1295,561,44,44,https://thinking-tester-contact-list.herokuapp.com/contacts/,30324,0,0
+1760186182589,32316,Transaction Controller,401,,Stress Test 1-4,,false,,4329,1958,43,43,null,0,0,0
+1760186182188,32717,Transaction Controller,401,,Stress Test 1-8,,false,,4329,1960,43,43,null,0,0,0
+1760186182189,1591,Log In User (POST),401,Unauthorized,Stress Test 1-8,,false,"Test failed: code expected to equal /
+
+****** received  : [[[401]]]
+
+****** comparison: [[[200]]]
+
+/",667,278,10,10,https://thinking-tester-contact-list.herokuapp.com/users/login,1591,0,1062
+1760186182591,1232,Log In User (POST),401,Unauthorized,Stress Test 1-4,,false,"Test failed: code expected to equal /
+
+****** received  : [[[401]]]
+
+****** comparison: [[[200]]]
+
+/",667,278,10,10,https://thinking-tester-contact-list.herokuapp.com/users/login,1232,0,832
+1760186183780,273,Add Contact (POST),401,Unauthorized,Stress Test 1-8,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",789,570,13,13,https://thinking-tester-contact-list.herokuapp.com/contacts,273,0,0
+1760186183823,267,Add Contact (POST),401,Unauthorized,Stress Test 1-4,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",789,572,14,14,https://thinking-tester-contact-list.herokuapp.com/contacts,267,0,0
+1760186184053,284,Get Contact By ID (GET),401,Unauthorized,Stress Test 1-8,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[401]]]
+
+****** comparison: [[[200]]]
+
+/",789,355,18,18,https://thinking-tester-contact-list.herokuapp.com/contacts/,284,0,0
+1760186184091,258,Get Contact By ID (GET),401,Unauthorized,Stress Test 1-4,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[401]]]
+
+****** comparison: [[[200]]]
+
+/",789,355,19,19,https://thinking-tester-contact-list.herokuapp.com/contacts/,258,0,0
+1760186184338,290,Get Contact List (GET),401,Unauthorized,Stress Test 1-8,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[401]]]
+
+****** comparison: [[[200]]]
+
+/",789,176,24,24,https://thinking-tester-contact-list.herokuapp.com/contacts,290,0,0
+1760186184350,278,Get Contact List (GET),401,Unauthorized,Stress Test 1-4,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[401]]]
+
+****** comparison: [[[200]]]
+
+/",789,176,24,24,https://thinking-tester-contact-list.herokuapp.com/contacts,278,0,0
+1760186184629,30276,Update Contact (PUT),503,Service Unavailable,Stress Test 1-8,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[503]]]
+
+****** comparison: [[[200]]]
+
+/",1295,581,43,43,https://thinking-tester-contact-list.herokuapp.com/contacts/,30276,0,0
+1760186184629,30276,Update Contact (PUT),503,Service Unavailable,Stress Test 1-4,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[503]]]
+
+****** comparison: [[[200]]]
+
+/",1295,577,43,43,https://thinking-tester-contact-list.herokuapp.com/contacts/,30276,0,0
+1760186182389,32600,Transaction Controller,401,,Stress Test 1-6,,false,,4329,1942,41,41,null,0,0,0
+1760186182391,1476,Log In User (POST),401,Unauthorized,Stress Test 1-6,,false,"Test failed: code expected to equal /
+
+****** received  : [[[401]]]
+
+****** comparison: [[[200]]]
+
+/",667,278,10,10,https://thinking-tester-contact-list.herokuapp.com/users/login,1476,0,860
+1760186183867,287,Add Contact (POST),401,Unauthorized,Stress Test 1-6,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",789,572,15,15,https://thinking-tester-contact-list.herokuapp.com/contacts,287,0,0
+1760186184155,283,Get Contact By ID (GET),401,Unauthorized,Stress Test 1-6,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[401]]]
+
+****** comparison: [[[200]]]
+
+/",789,355,20,20,https://thinking-tester-contact-list.herokuapp.com/contacts/,283,0,0
+1760186184438,268,Get Contact List (GET),401,Unauthorized,Stress Test 1-6,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[401]]]
+
+****** comparison: [[[200]]]
+
+/",789,176,26,26,https://thinking-tester-contact-list.herokuapp.com/contacts,268,0,0
+1760186184706,30283,Update Contact (PUT),503,Service Unavailable,Stress Test 1-6,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[503]]]
+
+****** comparison: [[[200]]]
+
+/",1295,561,41,41,https://thinking-tester-contact-list.herokuapp.com/contacts/,30283,0,0
+1760186182089,32967,Transaction Controller,401,,Stress Test 1-9,,false,,4329,1951,40,40,null,0,0,0
+1760186182089,1801,Log In User (POST),401,Unauthorized,Stress Test 1-9,,false,"Test failed: code expected to equal /
+
+****** received  : [[[401]]]
+
+****** comparison: [[[200]]]
+
+/",667,278,10,10,https://thinking-tester-contact-list.herokuapp.com/users/login,1801,0,1163
+1760186183890,296,Add Contact (POST),401,Unauthorized,Stress Test 1-9,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",789,572,15,15,https://thinking-tester-contact-list.herokuapp.com/contacts,296,0,0
+1760186184186,283,Get Contact By ID (GET),401,Unauthorized,Stress Test 1-9,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[401]]]
+
+****** comparison: [[[200]]]
+
+/",789,355,21,21,https://thinking-tester-contact-list.herokuapp.com/contacts/,283,0,0
+1760186184470,299,Get Contact List (GET),401,Unauthorized,Stress Test 1-9,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[401]]]
+
+****** comparison: [[[200]]]
+
+/",789,176,27,27,https://thinking-tester-contact-list.herokuapp.com/contacts,299,0,0
+1760186184769,30287,Update Contact (PUT),503,Service Unavailable,Stress Test 1-9,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[503]]]
+
+****** comparison: [[[200]]]
+
+/",1295,570,40,40,https://thinking-tester-contact-list.herokuapp.com/contacts/,30287,0,0
+1760186182789,32356,Transaction Controller,401,,Stress Test 1-2,,false,,4325,1941,39,39,null,0,0,0
+1760186182790,1280,Log In User (POST),401,Unauthorized,Stress Test 1-2,,false,"Test failed: code expected to equal /
+
+****** received  : [[[401]]]
+
+****** comparison: [[[200]]]
+
+/",667,278,13,13,https://thinking-tester-contact-list.herokuapp.com/users/login,1280,0,850
+1760186184070,267,Add Contact (POST),401,Unauthorized,Stress Test 1-2,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",789,570,18,18,https://thinking-tester-contact-list.herokuapp.com/contacts,267,0,0
+1760186184338,265,Get Contact By ID (GET),401,Unauthorized,Stress Test 1-2,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[401]]]
+
+****** comparison: [[[200]]]
+
+/",789,355,24,24,https://thinking-tester-contact-list.herokuapp.com/contacts/,265,0,0
+1760186184604,265,Get Contact List (GET),401,Unauthorized,Stress Test 1-2,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[401]]]
+
+****** comparison: [[[200]]]
+
+/",789,176,29,29,https://thinking-tester-contact-list.herokuapp.com/contacts,265,0,0
+1760186184870,30275,Update Contact (PUT),503,Service Unavailable,Stress Test 1-2,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[503]]]
+
+****** comparison: [[[200]]]
+
+/",1291,562,39,39,https://thinking-tester-contact-list.herokuapp.com/contacts/,30275,0,0
+1760186184088,32552,Transaction Controller,401,,Stress Test 1-27,,false,,4301,1964,38,38,null,0,0,0
+1760186184088,1209,Log In User (POST),401,Unauthorized,Stress Test 1-27,,false,"Test failed: code expected to equal /
+
+****** received  : [[[401]]]
+
+****** comparison: [[[200]]]
+
+/",663,278,30,30,https://thinking-tester-contact-list.herokuapp.com/users/login,1209,0,818
+1760186185297,315,Add Contact (POST),401,Unauthorized,Stress Test 1-27,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",785,576,30,30,https://thinking-tester-contact-list.herokuapp.com/contacts,315,0,0
+1760186185612,321,Get Contact By ID (GET),401,Unauthorized,Stress Test 1-27,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[401]]]
+
+****** comparison: [[[200]]]
+
+/",785,355,30,30,https://thinking-tester-contact-list.herokuapp.com/contacts/,321,0,0
+1760186185933,321,Get Contact List (GET),401,Unauthorized,Stress Test 1-27,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[401]]]
+
+****** comparison: [[[200]]]
+
+/",781,176,30,30,https://thinking-tester-contact-list.herokuapp.com/contacts,320,0,0
+1760186186254,30386,Update Contact (PUT),503,Service Unavailable,Stress Test 1-27,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[503]]]
+
+****** comparison: [[[200]]]
+
+/",1287,579,38,38,https://thinking-tester-contact-list.herokuapp.com/contacts/,30386,0,0
+1760186184138,32565,Transaction Controller,401,,Stress Test 1-26,,false,,4301,2001,37,37,null,0,0,0
+1760186184138,1334,Log In User (POST),401,Unauthorized,Stress Test 1-26,,false,"Test failed: code expected to equal /
+
+****** received  : [[[401]]]
+
+****** comparison: [[[200]]]
+
+/",663,278,30,30,https://thinking-tester-contact-list.herokuapp.com/users/login,1334,0,881
+1760186185472,308,Add Contact (POST),401,Unauthorized,Stress Test 1-26,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",785,575,30,30,https://thinking-tester-contact-list.herokuapp.com/contacts,308,0,0
+1760186185781,352,Get Contact By ID (GET),401,Unauthorized,Stress Test 1-26,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[401]]]
+
+****** comparison: [[[200]]]
+
+/",785,355,30,30,https://thinking-tester-contact-list.herokuapp.com/contacts/,352,0,0
+1760186186133,293,Get Contact List (GET),401,Unauthorized,Stress Test 1-26,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[401]]]
+
+****** comparison: [[[200]]]
+
+/",781,176,30,30,https://thinking-tester-contact-list.herokuapp.com/contacts,293,0,0
+1760186186427,30276,Update Contact (PUT),503,Service Unavailable,Stress Test 1-26,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[503]]]
+
+****** comparison: [[[200]]]
+
+/",1287,617,37,37,https://thinking-tester-contact-list.herokuapp.com/contacts/,30276,0,0
+1760186184239,32538,Transaction Controller,401,,Stress Test 1-24,,false,,4301,1959,36,36,null,0,0,0
+1760186184241,1167,Log In User (POST),401,Unauthorized,Stress Test 1-24,,false,"Test failed: code expected to equal /
+
+****** received  : [[[401]]]
+
+****** comparison: [[[200]]]
+
+/",663,278,30,30,https://thinking-tester-contact-list.herokuapp.com/users/login,1167,0,797
+1760186185409,325,Add Contact (POST),401,Unauthorized,Stress Test 1-24,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",785,574,30,30,https://thinking-tester-contact-list.herokuapp.com/contacts,325,0,0
+1760186185735,483,Get Contact By ID (GET),401,Unauthorized,Stress Test 1-24,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[401]]]
+
+****** comparison: [[[200]]]
+
+/",785,355,30,30,https://thinking-tester-contact-list.herokuapp.com/contacts/,483,0,0
+1760186186218,280,Get Contact List (GET),401,Unauthorized,Stress Test 1-24,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[401]]]
+
+****** comparison: [[[200]]]
+
+/",781,176,30,30,https://thinking-tester-contact-list.herokuapp.com/contacts,280,0,0
+1760186186498,30279,Update Contact (PUT),503,Service Unavailable,Stress Test 1-24,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[503]]]
+
+****** comparison: [[[200]]]
+
+/",1287,576,36,36,https://thinking-tester-contact-list.herokuapp.com/contacts/,30279,0,0
+1760186184187,32636,Transaction Controller,401,,Stress Test 1-25,,false,,4297,1969,35,35,null,0,0,0
+1760186184188,1383,Log In User (POST),401,Unauthorized,Stress Test 1-25,,false,"Test failed: code expected to equal /
+
+****** received  : [[[401]]]
+
+****** comparison: [[[200]]]
+
+/",663,278,30,30,https://thinking-tester-contact-list.herokuapp.com/users/login,1383,0,867
+1760186185571,361,Add Contact (POST),401,Unauthorized,Stress Test 1-25,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",785,574,30,30,https://thinking-tester-contact-list.herokuapp.com/contacts,361,0,0
+1760186185932,323,Get Contact By ID (GET),401,Unauthorized,Stress Test 1-25,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[401]]]
+
+****** comparison: [[[200]]]
+
+/",781,355,30,30,https://thinking-tester-contact-list.herokuapp.com/contacts/,323,0,0
+1760186186255,288,Get Contact List (GET),401,Unauthorized,Stress Test 1-25,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[401]]]
+
+****** comparison: [[[200]]]
+
+/",781,176,30,30,https://thinking-tester-contact-list.herokuapp.com/contacts,288,0,0
+1760186186544,30279,Update Contact (PUT),503,Service Unavailable,Stress Test 1-25,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[503]]]
+
+****** comparison: [[[200]]]
+
+/",1287,586,35,35,https://thinking-tester-contact-list.herokuapp.com/contacts/,30279,0,0
+1760186184339,32542,Transaction Controller,401,,Stress Test 1-22,,false,,4297,1952,34,34,null,0,0,0
+1760186184340,1362,Log In User (POST),401,Unauthorized,Stress Test 1-22,,false,"Test failed: code expected to equal /
+
+****** received  : [[[401]]]
+
+****** comparison: [[[200]]]
+
+/",663,278,30,30,https://thinking-tester-contact-list.herokuapp.com/users/login,1362,0,888
+1760186185703,313,Add Contact (POST),401,Unauthorized,Stress Test 1-22,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",785,574,30,30,https://thinking-tester-contact-list.herokuapp.com/contacts,313,0,0
+1760186186017,297,Get Contact By ID (GET),401,Unauthorized,Stress Test 1-22,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[401]]]
+
+****** comparison: [[[200]]]
+
+/",781,355,30,30,https://thinking-tester-contact-list.herokuapp.com/contacts/,297,0,0
+1760186186314,292,Get Contact List (GET),401,Unauthorized,Stress Test 1-22,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[401]]]
+
+****** comparison: [[[200]]]
+
+/",781,176,30,30,https://thinking-tester-contact-list.herokuapp.com/contacts,292,0,0
+1760186186607,30274,Update Contact (PUT),503,Service Unavailable,Stress Test 1-22,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[503]]]
+
+****** comparison: [[[200]]]
+
+/",1287,569,34,34,https://thinking-tester-contact-list.herokuapp.com/contacts/,30274,0,0
+1760186184389,32609,Transaction Controller,401,,Stress Test 1-21,,false,,4297,1968,33,33,null,0,0,0
+1760186184390,1344,Log In User (POST),401,Unauthorized,Stress Test 1-21,,false,"Test failed: code expected to equal /
+
+****** received  : [[[401]]]
+
+****** comparison: [[[200]]]
+
+/",663,278,30,30,https://thinking-tester-contact-list.herokuapp.com/users/login,1344,0,821
+1760186185734,282,Add Contact (POST),401,Unauthorized,Stress Test 1-21,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",785,574,30,30,https://thinking-tester-contact-list.herokuapp.com/contacts,282,0,0
+1760186186017,378,Get Contact By ID (GET),401,Unauthorized,Stress Test 1-21,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[401]]]
+
+****** comparison: [[[200]]]
+
+/",781,355,30,30,https://thinking-tester-contact-list.herokuapp.com/contacts/,378,0,0
+1760186186395,327,Get Contact List (GET),401,Unauthorized,Stress Test 1-21,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[401]]]
+
+****** comparison: [[[200]]]
+
+/",781,176,30,30,https://thinking-tester-contact-list.herokuapp.com/contacts,327,0,0
+1760186186723,30275,Update Contact (PUT),503,Service Unavailable,Stress Test 1-21,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[503]]]
+
+****** comparison: [[[200]]]
+
+/",1287,585,33,33,https://thinking-tester-contact-list.herokuapp.com/contacts/,30275,0,0
+1760186184488,32596,Transaction Controller,401,,Stress Test 1-19,,false,,4293,1953,32,32,null,0,0,0
+1760186184489,1443,Log In User (POST),401,Unauthorized,Stress Test 1-19,,false,"Test failed: code expected to equal /
+
+****** received  : [[[401]]]
+
+****** comparison: [[[200]]]
+
+/",663,278,30,30,https://thinking-tester-contact-list.herokuapp.com/users/login,1443,0,847
+1760186185932,322,Add Contact (POST),401,Unauthorized,Stress Test 1-19,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",781,576,30,30,https://thinking-tester-contact-list.herokuapp.com/contacts,322,0,0
+1760186186254,289,Get Contact By ID (GET),401,Unauthorized,Stress Test 1-19,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[401]]]
+
+****** comparison: [[[200]]]
+
+/",781,355,30,30,https://thinking-tester-contact-list.herokuapp.com/contacts/,289,0,0
+1760186186544,268,Get Contact List (GET),401,Unauthorized,Stress Test 1-19,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[401]]]
+
+****** comparison: [[[200]]]
+
+/",781,176,30,30,https://thinking-tester-contact-list.herokuapp.com/contacts,268,0,0
+1760186186813,30271,Update Contact (PUT),503,Service Unavailable,Stress Test 1-19,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[503]]]
+
+****** comparison: [[[200]]]
+
+/",1287,568,32,32,https://thinking-tester-contact-list.herokuapp.com/contacts/,30271,0,0
+1760186184639,32698,Transaction Controller,401,,Stress Test 1-16,,false,,4297,1956,31,31,null,0,0,0
+1760186184640,1578,Log In User (POST),401,Unauthorized,Stress Test 1-16,,false,"Test failed: code expected to equal /
+
+****** received  : [[[401]]]
+
+****** comparison: [[[200]]]
+
+/",663,278,30,30,https://thinking-tester-contact-list.herokuapp.com/users/login,1578,0,872
+1760186186218,280,Add Contact (POST),401,Unauthorized,Stress Test 1-16,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",781,574,30,30,https://thinking-tester-contact-list.herokuapp.com/contacts,280,0,0
+1760186186498,298,Get Contact By ID (GET),401,Unauthorized,Stress Test 1-16,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[401]]]
+
+****** comparison: [[[200]]]
+
+/",781,355,30,30,https://thinking-tester-contact-list.herokuapp.com/contacts/,297,0,0
+1760186186796,270,Get Contact List (GET),401,Unauthorized,Stress Test 1-16,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[401]]]
+
+****** comparison: [[[200]]]
+
+/",781,176,30,30,https://thinking-tester-contact-list.herokuapp.com/contacts,269,0,0
+1760186187066,30271,Update Contact (PUT),503,Service Unavailable,Stress Test 1-16,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[503]]]
+
+****** comparison: [[[200]]]
+
+/",1291,573,31,31,https://thinking-tester-contact-list.herokuapp.com/contacts/,30271,0,0
+1760186184588,32753,Transaction Controller,401,,Stress Test 1-17,,false,,4297,1977,30,30,null,0,0,0
+1760186184589,1544,Log In User (POST),401,Unauthorized,Stress Test 1-17,,false,"Test failed: code expected to equal /
+
+****** received  : [[[401]]]
+
+****** comparison: [[[200]]]
+
+/",663,278,30,30,https://thinking-tester-contact-list.herokuapp.com/users/login,1544,0,836
+1760186186133,293,Add Contact (POST),401,Unauthorized,Stress Test 1-17,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",781,572,30,30,https://thinking-tester-contact-list.herokuapp.com/contacts,293,0,0
+1760186186427,295,Get Contact By ID (GET),401,Unauthorized,Stress Test 1-17,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[401]]]
+
+****** comparison: [[[200]]]
+
+/",781,355,30,30,https://thinking-tester-contact-list.herokuapp.com/contacts/,295,0,0
+1760186186723,343,Get Contact List (GET),401,Unauthorized,Stress Test 1-17,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[401]]]
+
+****** comparison: [[[200]]]
+
+/",781,176,30,30,https://thinking-tester-contact-list.herokuapp.com/contacts,342,0,0
+1760186187066,30275,Update Contact (PUT),503,Service Unavailable,Stress Test 1-17,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[503]]]
+
+****** comparison: [[[200]]]
+
+/",1291,596,30,30,https://thinking-tester-contact-list.herokuapp.com/contacts/,30275,0,0
+1760186184838,32551,Transaction Controller,401,,Stress Test 1-12,,false,,4297,1957,29,29,null,0,0,0
+1760186184839,1416,Log In User (POST),401,Unauthorized,Stress Test 1-12,,false,"Test failed: code expected to equal /
+
+****** received  : [[[401]]]
+
+****** comparison: [[[200]]]
+
+/",663,278,30,30,https://thinking-tester-contact-list.herokuapp.com/users/login,1416,0,806
+1760186186256,287,Add Contact (POST),401,Unauthorized,Stress Test 1-12,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",781,572,30,30,https://thinking-tester-contact-list.herokuapp.com/contacts,287,0,0
+1760186186544,268,Get Contact By ID (GET),401,Unauthorized,Stress Test 1-12,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[401]]]
+
+****** comparison: [[[200]]]
+
+/",781,355,30,30,https://thinking-tester-contact-list.herokuapp.com/contacts/,268,0,0
+1760186186812,296,Get Contact List (GET),401,Unauthorized,Stress Test 1-12,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[401]]]
+
+****** comparison: [[[200]]]
+
+/",781,176,30,30,https://thinking-tester-contact-list.herokuapp.com/contacts,296,0,0
+1760186187108,30281,Update Contact (PUT),503,Service Unavailable,Stress Test 1-12,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[503]]]
+
+****** comparison: [[[200]]]
+
+/",1291,576,29,29,https://thinking-tester-contact-list.herokuapp.com/contacts/,30281,0,0
+1760186187989,32766,Transaction Controller,401,,Stress Test 1-58,,false,,4313,1971,28,28,null,0,0,0
+1760186187950,32805,Transaction Controller,401,,Stress Test 1-59,,false,,4313,1950,28,28,null,0,0,0
+1760186187989,1324,Log In User (POST),401,Unauthorized,Stress Test 1-58,,false,"Test failed: code expected to equal /
+
+****** received  : [[[401]]]
+
+****** comparison: [[[200]]]
+
+/",667,278,60,60,https://thinking-tester-contact-list.herokuapp.com/users/login,1324,0,845
+1760186189313,316,Add Contact (POST),401,Unauthorized,Stress Test 1-58,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",785,576,60,60,https://thinking-tester-contact-list.herokuapp.com/contacts,316,0,0
+1760186187951,1212,Log In User (POST),401,Unauthorized,Stress Test 1-59,,false,"Test failed: code expected to equal /
+
+****** received  : [[[401]]]
+
+****** comparison: [[[200]]]
+
+/",667,278,60,60,https://thinking-tester-contact-list.herokuapp.com/users/login,1212,0,842
+1760186189630,419,Get Contact By ID (GET),401,Unauthorized,Stress Test 1-58,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[401]]]
+
+****** comparison: [[[200]]]
+
+/",785,355,60,60,https://thinking-tester-contact-list.herokuapp.com/contacts/,419,0,0
+1760186189164,307,Add Contact (POST),401,Unauthorized,Stress Test 1-59,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",785,574,60,60,https://thinking-tester-contact-list.herokuapp.com/contacts,307,0,0
+1760186190049,314,Get Contact List (GET),401,Unauthorized,Stress Test 1-58,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[401]]]
+
+****** comparison: [[[200]]]
+
+/",785,176,60,60,https://thinking-tester-contact-list.herokuapp.com/contacts,314,0,0
+1760186189471,469,Get Contact By ID (GET),401,Unauthorized,Stress Test 1-59,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[401]]]
+
+****** comparison: [[[200]]]
+
+/",785,355,60,60,https://thinking-tester-contact-list.herokuapp.com/contacts/,469,0,0
+1760186190363,30392,Update Contact (PUT),503,Service Unavailable,Stress Test 1-58,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[503]]]
+
+****** comparison: [[[200]]]
+
+/",1291,586,28,28,https://thinking-tester-contact-list.herokuapp.com/contacts/,30392,0,0
+1760186189940,518,Get Contact List (GET),401,Unauthorized,Stress Test 1-59,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[401]]]
+
+****** comparison: [[[200]]]
+
+/",785,176,60,60,https://thinking-tester-contact-list.herokuapp.com/contacts,518,0,0
+1760186190458,30297,Update Contact (PUT),503,Service Unavailable,Stress Test 1-59,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[503]]]
+
+****** comparison: [[[200]]]
+
+/",1291,567,28,28,https://thinking-tester-contact-list.herokuapp.com/contacts/,30297,0,0
+1760186187973,32982,Transaction Controller,401,,Stress Test 1-5,,false,,4309,1959,26,26,null,0,0,0
+1760186187974,1455,Log In User (POST),401,Unauthorized,Stress Test 1-5,,false,"Test failed: code expected to equal /
+
+****** received  : [[[401]]]
+
+****** comparison: [[[200]]]
+
+/",663,278,60,60,https://thinking-tester-contact-list.herokuapp.com/users/login,1455,0,860
+1760186189429,411,Add Contact (POST),401,Unauthorized,Stress Test 1-5,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",785,576,60,60,https://thinking-tester-contact-list.herokuapp.com/contacts,410,0,0
+1760186189840,494,Get Contact By ID (GET),401,Unauthorized,Stress Test 1-5,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[401]]]
+
+****** comparison: [[[200]]]
+
+/",785,355,60,60,https://thinking-tester-contact-list.herokuapp.com/contacts/,494,0,0
+1760186190335,332,Get Contact List (GET),401,Unauthorized,Stress Test 1-5,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[401]]]
+
+****** comparison: [[[200]]]
+
+/",785,176,60,60,https://thinking-tester-contact-list.herokuapp.com/contacts,332,0,0
+1760186190667,30288,Update Contact (PUT),503,Service Unavailable,Stress Test 1-5,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[503]]]
+
+****** comparison: [[[200]]]
+
+/",1291,574,26,26,https://thinking-tester-contact-list.herokuapp.com/contacts/,30288,0,0
+1760186188050,32937,Transaction Controller,401,,Stress Test 1-56,,false,,4309,1942,25,25,null,0,0,0
+1760186188050,1462,Log In User (POST),401,Unauthorized,Stress Test 1-56,,false,"Test failed: code expected to equal /
+
+****** received  : [[[401]]]
+
+****** comparison: [[[200]]]
+
+/",663,278,60,60,https://thinking-tester-contact-list.herokuapp.com/users/login,1462,0,846
+1760186189512,537,Add Contact (POST),401,Unauthorized,Stress Test 1-56,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",785,576,60,60,https://thinking-tester-contact-list.herokuapp.com/contacts,537,0,0
+1760186190049,409,Get Contact By ID (GET),401,Unauthorized,Stress Test 1-56,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[401]]]
+
+****** comparison: [[[200]]]
+
+/",785,355,60,60,https://thinking-tester-contact-list.herokuapp.com/contacts/,409,0,0
+1760186190458,267,Get Contact List (GET),401,Unauthorized,Stress Test 1-56,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[401]]]
+
+****** comparison: [[[200]]]
+
+/",785,176,60,60,https://thinking-tester-contact-list.herokuapp.com/contacts,267,0,0
+1760186190725,30262,Update Contact (PUT),503,Service Unavailable,Stress Test 1-56,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[503]]]
+
+****** comparison: [[[200]]]
+
+/",1291,557,25,25,https://thinking-tester-contact-list.herokuapp.com/contacts/,30262,0,0
+1760186188222,32800,Transaction Controller,401,,Stress Test 1-51,,false,,4309,1947,24,24,null,0,0,0
+1760186188222,1531,Log In User (POST),401,Unauthorized,Stress Test 1-51,,false,"Test failed: code expected to equal /
+
+****** received  : [[[401]]]
+
+****** comparison: [[[200]]]
+
+/",663,278,60,60,https://thinking-tester-contact-list.herokuapp.com/users/login,1531,0,859
+1760186189753,360,Add Contact (POST),401,Unauthorized,Stress Test 1-51,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",785,576,60,60,https://thinking-tester-contact-list.herokuapp.com/contacts,360,0,0
+1760186190114,294,Get Contact By ID (GET),401,Unauthorized,Stress Test 1-51,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[401]]]
+
+****** comparison: [[[200]]]
+
+/",785,355,60,60,https://thinking-tester-contact-list.herokuapp.com/contacts/,294,0,0
+1760186190409,315,Get Contact List (GET),401,Unauthorized,Stress Test 1-51,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[401]]]
+
+****** comparison: [[[200]]]
+
+/",785,176,60,60,https://thinking-tester-contact-list.herokuapp.com/contacts,315,0,0
+1760186190725,30297,Update Contact (PUT),503,Service Unavailable,Stress Test 1-51,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[503]]]
+
+****** comparison: [[[200]]]
+
+/",1291,562,24,24,https://thinking-tester-contact-list.herokuapp.com/contacts/,30297,0,0
+1760186188022,33033,Transaction Controller,401,,Stress Test 1-57,,false,,4309,1968,23,23,null,0,0,0
+1760186188088,32967,Transaction Controller,401,,Stress Test 1-55,,false,,4309,1947,23,23,null,0,0,0
+1760186188022,1607,Log In User (POST),401,Unauthorized,Stress Test 1-57,,false,"Test failed: code expected to equal /
+
+****** received  : [[[401]]]
+
+****** comparison: [[[200]]]
+
+/",663,278,60,60,https://thinking-tester-contact-list.herokuapp.com/users/login,1607,0,876
+1760186189630,310,Add Contact (POST),401,Unauthorized,Stress Test 1-57,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",785,574,60,60,https://thinking-tester-contact-list.herokuapp.com/contacts,310,0,0
+1760186188089,1664,Log In User (POST),401,Unauthorized,Stress Test 1-55,,false,"Test failed: code expected to equal /
+
+****** received  : [[[401]]]
+
+****** comparison: [[[200]]]
+
+/",663,278,60,60,https://thinking-tester-contact-list.herokuapp.com/users/login,1664,0,880
+1760186189940,519,Get Contact By ID (GET),401,Unauthorized,Stress Test 1-57,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[401]]]
+
+****** comparison: [[[200]]]
+
+/",785,355,60,60,https://thinking-tester-contact-list.herokuapp.com/contacts/,519,0,0
+1760186189754,295,Add Contact (POST),401,Unauthorized,Stress Test 1-55,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",785,572,60,60,https://thinking-tester-contact-list.herokuapp.com/contacts,295,0,0
+1760186190049,410,Get Contact By ID (GET),401,Unauthorized,Stress Test 1-55,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[401]]]
+
+****** comparison: [[[200]]]
+
+/",785,355,60,60,https://thinking-tester-contact-list.herokuapp.com/contacts/,410,0,0
+1760186190459,294,Get Contact List (GET),401,Unauthorized,Stress Test 1-57,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[401]]]
+
+****** comparison: [[[200]]]
+
+/",785,176,60,60,https://thinking-tester-contact-list.herokuapp.com/contacts,294,0,0
+1760186190459,294,Get Contact List (GET),401,Unauthorized,Stress Test 1-55,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[401]]]
+
+****** comparison: [[[200]]]
+
+/",785,176,60,60,https://thinking-tester-contact-list.herokuapp.com/contacts,294,0,0
+1760186190753,30302,Update Contact (PUT),503,Service Unavailable,Stress Test 1-57,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[503]]]
+
+****** comparison: [[[200]]]
+
+/",1291,585,23,23,https://thinking-tester-contact-list.herokuapp.com/contacts/,30302,0,0
+1760186190753,30302,Update Contact (PUT),503,Service Unavailable,Stress Test 1-55,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[503]]]
+
+****** comparison: [[[200]]]
+
+/",1291,566,23,23,https://thinking-tester-contact-list.herokuapp.com/contacts/,30302,0,0
+1760186188485,32719,Transaction Controller,401,,Stress Test 1-43,,false,,4321,1957,21,21,null,0,0,0
+1760186188189,33015,Transaction Controller,401,,Stress Test 1-52,,false,,4321,1951,21,21,null,0,0,0
+1760186188190,1859,Log In User (POST),401,Unauthorized,Stress Test 1-52,,false,"Test failed: code expected to equal /
+
+****** received  : [[[401]]]
+
+****** comparison: [[[200]]]
+
+/",663,278,60,60,https://thinking-tester-contact-list.herokuapp.com/users/login,1859,0,864
+1760186188485,1456,Log In User (POST),401,Unauthorized,Stress Test 1-43,,false,"Test failed: code expected to equal /
+
+****** received  : [[[401]]]
+
+****** comparison: [[[200]]]
+
+/",663,278,60,60,https://thinking-tester-contact-list.herokuapp.com/users/login,1456,0,849
+1760186190049,313,Add Contact (POST),401,Unauthorized,Stress Test 1-52,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",785,576,60,60,https://thinking-tester-contact-list.herokuapp.com/contacts,313,0,0
+1760186188192,33012,Transaction Controller,401,,Stress Test 1-1,,false,,4321,1966,21,21,null,0,0,0
+1760186189941,314,Add Contact (POST),401,Unauthorized,Stress Test 1-43,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",785,576,60,60,https://thinking-tester-contact-list.herokuapp.com/contacts,314,0,0
+1760186190362,279,Get Contact By ID (GET),401,Unauthorized,Stress Test 1-52,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[401]]]
+
+****** comparison: [[[200]]]
+
+/",785,355,60,60,https://thinking-tester-contact-list.herokuapp.com/contacts/,279,0,0
+1760186190256,385,Get Contact By ID (GET),401,Unauthorized,Stress Test 1-43,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[401]]]
+
+****** comparison: [[[200]]]
+
+/",785,355,60,60,https://thinking-tester-contact-list.herokuapp.com/contacts/,385,0,0
+1760186188193,1747,Log In User (POST),401,Unauthorized,Stress Test 1-1,,false,"Test failed: code expected to equal /
+
+****** received  : [[[401]]]
+
+****** comparison: [[[200]]]
+
+/",663,278,60,60,https://thinking-tester-contact-list.herokuapp.com/users/login,1747,0,861
+1760186190641,277,Get Contact List (GET),401,Unauthorized,Stress Test 1-52,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[401]]]
+
+****** comparison: [[[200]]]
+
+/",785,176,60,60,https://thinking-tester-contact-list.herokuapp.com/contacts,277,0,0
+1760186189940,422,Add Contact (POST),401,Unauthorized,Stress Test 1-1,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",785,576,60,60,https://thinking-tester-contact-list.herokuapp.com/contacts,422,0,0
+1760186190918,30286,Update Contact (PUT),503,Service Unavailable,Stress Test 1-52,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[503]]]
+
+****** comparison: [[[200]]]
+
+/",1303,566,21,21,https://thinking-tester-contact-list.herokuapp.com/contacts/,30286,0,0
+1760186190362,279,Get Contact By ID (GET),401,Unauthorized,Stress Test 1-1,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[401]]]
+
+****** comparison: [[[200]]]
+
+/",785,355,60,60,https://thinking-tester-contact-list.herokuapp.com/contacts/,279,0,0
+1760186190641,277,Get Contact List (GET),401,Unauthorized,Stress Test 1-43,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[401]]]
+
+****** comparison: [[[200]]]
+
+/",785,176,60,60,https://thinking-tester-contact-list.herokuapp.com/contacts,277,0,0
+1760186190641,277,Get Contact List (GET),401,Unauthorized,Stress Test 1-1,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[401]]]
+
+****** comparison: [[[200]]]
+
+/",785,176,60,60,https://thinking-tester-contact-list.herokuapp.com/contacts,277,0,0
+1760186190919,30285,Update Contact (PUT),503,Service Unavailable,Stress Test 1-43,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[503]]]
+
+****** comparison: [[[200]]]
+
+/",1303,572,21,21,https://thinking-tester-contact-list.herokuapp.com/contacts/,30285,0,0
+1760186190918,30286,Update Contact (PUT),503,Service Unavailable,Stress Test 1-1,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[503]]]
+
+****** comparison: [[[200]]]
+
+/",1303,581,21,21,https://thinking-tester-contact-list.herokuapp.com/contacts/,30286,0,0
+1760186188654,32586,Transaction Controller,401,,Stress Test 1-38,,false,,4321,1982,18,18,null,0,0,0
+1760186188654,1459,Log In User (POST),401,Unauthorized,Stress Test 1-38,,false,"Test failed: code expected to equal /
+
+****** received  : [[[401]]]
+
+****** comparison: [[[200]]]
+
+/",663,278,60,60,https://thinking-tester-contact-list.herokuapp.com/users/login,1459,0,844
+1760186190114,294,Add Contact (POST),401,Unauthorized,Stress Test 1-38,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",785,572,60,60,https://thinking-tester-contact-list.herokuapp.com/contacts,294,0,0
+1760186190409,285,Get Contact By ID (GET),401,Unauthorized,Stress Test 1-38,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[401]]]
+
+****** comparison: [[[200]]]
+
+/",785,355,60,60,https://thinking-tester-contact-list.herokuapp.com/contacts/,285,0,0
+1760186190694,275,Get Contact List (GET),401,Unauthorized,Stress Test 1-38,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[401]]]
+
+****** comparison: [[[200]]]
+
+/",785,176,60,60,https://thinking-tester-contact-list.herokuapp.com/contacts,275,0,0
+1760186190969,30271,Update Contact (PUT),503,Service Unavailable,Stress Test 1-38,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[503]]]
+
+****** comparison: [[[200]]]
+
+/",1303,601,18,18,https://thinking-tester-contact-list.herokuapp.com/contacts/,30271,0,0
+1760186188618,32658,Transaction Controller,401,,Stress Test 1-39,,false,,4321,1960,17,17,null,0,0,0
+1760186188618,1431,Log In User (POST),401,Unauthorized,Stress Test 1-39,,false,"Test failed: code expected to equal /
+
+****** received  : [[[401]]]
+
+****** comparison: [[[200]]]
+
+/",663,278,60,60,https://thinking-tester-contact-list.herokuapp.com/users/login,1431,0,839
+1760186188351,32925,Transaction Controller,401,,Stress Test 1-47,,false,,4321,1959,17,17,null,0,0,0
+1760186190049,314,Add Contact (POST),401,Unauthorized,Stress Test 1-39,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",785,576,60,60,https://thinking-tester-contact-list.herokuapp.com/contacts,314,0,0
+1760186188351,1433,Log In User (POST),401,Unauthorized,Stress Test 1-47,,false,"Test failed: code expected to equal /
+
+****** received  : [[[401]]]
+
+****** comparison: [[[200]]]
+
+/",663,278,60,60,https://thinking-tester-contact-list.herokuapp.com/users/login,1433,0,872
+1760186190363,361,Get Contact By ID (GET),401,Unauthorized,Stress Test 1-39,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[401]]]
+
+****** comparison: [[[200]]]
+
+/",785,355,60,60,https://thinking-tester-contact-list.herokuapp.com/contacts/,361,0,0
+1760186189784,330,Add Contact (POST),401,Unauthorized,Stress Test 1-47,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",785,576,60,60,https://thinking-tester-contact-list.herokuapp.com/contacts,330,0,0
+1760186190725,272,Get Contact List (GET),401,Unauthorized,Stress Test 1-39,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[401]]]
+
+****** comparison: [[[200]]]
+
+/",785,176,60,60,https://thinking-tester-contact-list.herokuapp.com/contacts,272,0,0
+1760186190114,611,Get Contact By ID (GET),401,Unauthorized,Stress Test 1-47,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[401]]]
+
+****** comparison: [[[200]]]
+
+/",785,355,60,60,https://thinking-tester-contact-list.herokuapp.com/contacts/,611,0,0
+1760186190725,272,Get Contact List (GET),401,Unauthorized,Stress Test 1-47,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[401]]]
+
+****** comparison: [[[200]]]
+
+/",785,176,60,60,https://thinking-tester-contact-list.herokuapp.com/contacts,272,0,0
+1760186190997,30279,Update Contact (PUT),503,Service Unavailable,Stress Test 1-39,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[503]]]
+
+****** comparison: [[[200]]]
+
+/",1303,575,17,17,https://thinking-tester-contact-list.herokuapp.com/contacts/,30279,0,0
+1760186190997,30279,Update Contact (PUT),503,Service Unavailable,Stress Test 1-47,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[503]]]
+
+****** comparison: [[[200]]]
+
+/",1303,574,17,17,https://thinking-tester-contact-list.herokuapp.com/contacts/,30279,0,0
+1760186188584,32739,Transaction Controller,401,,Stress Test 1-40,,false,,4321,1959,15,15,null,0,0,0
+1760186188585,1602,Log In User (POST),401,Unauthorized,Stress Test 1-40,,false,"Test failed: code expected to equal /
+
+****** received  : [[[401]]]
+
+****** comparison: [[[200]]]
+
+/",663,278,60,60,https://thinking-tester-contact-list.herokuapp.com/users/login,1602,0,871
+1760186190187,272,Add Contact (POST),401,Unauthorized,Stress Test 1-40,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",785,576,60,60,https://thinking-tester-contact-list.herokuapp.com/contacts,272,0,0
+1760186190460,293,Get Contact By ID (GET),401,Unauthorized,Stress Test 1-40,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[401]]]
+
+****** comparison: [[[200]]]
+
+/",785,355,60,60,https://thinking-tester-contact-list.herokuapp.com/contacts/,293,0,0
+1760186190753,294,Get Contact List (GET),401,Unauthorized,Stress Test 1-40,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[401]]]
+
+****** comparison: [[[200]]]
+
+/",785,176,60,60,https://thinking-tester-contact-list.herokuapp.com/contacts,294,0,0
+1760186191048,30275,Update Contact (PUT),503,Service Unavailable,Stress Test 1-40,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[503]]]
+
+****** comparison: [[[200]]]
+
+/",1303,574,15,15,https://thinking-tester-contact-list.herokuapp.com/contacts/,30275,0,0
+1760186188287,33083,Transaction Controller,401,,Stress Test 1-49,,false,,4321,1947,14,14,null,0,0,0
+1760186188288,1899,Log In User (POST),401,Unauthorized,Stress Test 1-49,,false,"Test failed: code expected to equal /
+
+****** received  : [[[401]]]
+
+****** comparison: [[[200]]]
+
+/",663,278,60,60,https://thinking-tester-contact-list.herokuapp.com/users/login,1899,0,854
+1760186190187,351,Add Contact (POST),401,Unauthorized,Stress Test 1-49,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",785,572,60,60,https://thinking-tester-contact-list.herokuapp.com/contacts,351,0,0
+1760186190539,281,Get Contact By ID (GET),401,Unauthorized,Stress Test 1-49,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[401]]]
+
+****** comparison: [[[200]]]
+
+/",785,355,60,60,https://thinking-tester-contact-list.herokuapp.com/contacts/,281,0,0
+1760186190820,286,Get Contact List (GET),401,Unauthorized,Stress Test 1-49,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[401]]]
+
+****** comparison: [[[200]]]
+
+/",785,176,60,60,https://thinking-tester-contact-list.herokuapp.com/contacts,286,0,0
+1760186191106,30264,Update Contact (PUT),503,Service Unavailable,Stress Test 1-49,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[503]]]
+
+****** comparison: [[[200]]]
+
+/",1303,566,14,14,https://thinking-tester-contact-list.herokuapp.com/contacts/,30264,0,0
+1760186188250,33136,Transaction Controller,401,,Stress Test 1-50,,false,,4321,1978,13,13,null,0,0,0
+1760186188251,1321,Log In User (POST),401,Unauthorized,Stress Test 1-50,,false,"Test failed: code expected to equal /
+
+****** received  : [[[401]]]
+
+****** comparison: [[[200]]]
+
+/",663,278,60,60,https://thinking-tester-contact-list.herokuapp.com/users/login,1321,0,858
+1760186189572,966,Add Contact (POST),401,Unauthorized,Stress Test 1-50,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",785,576,60,60,https://thinking-tester-contact-list.herokuapp.com/contacts,966,0,0
+1760186190539,281,Get Contact By ID (GET),401,Unauthorized,Stress Test 1-50,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[401]]]
+
+****** comparison: [[[200]]]
+
+/",785,355,60,60,https://thinking-tester-contact-list.herokuapp.com/contacts/,281,0,0
+1760186190820,286,Get Contact List (GET),401,Unauthorized,Stress Test 1-50,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[401]]]
+
+****** comparison: [[[200]]]
+
+/",785,176,60,60,https://thinking-tester-contact-list.herokuapp.com/contacts,286,0,0
+1760186191107,30279,Update Contact (PUT),503,Service Unavailable,Stress Test 1-50,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[503]]]
+
+****** comparison: [[[200]]]
+
+/",1303,593,13,13,https://thinking-tester-contact-list.herokuapp.com/contacts/,30279,0,0
+1760186188687,32776,Transaction Controller,401,,Stress Test 1-37,,false,,4333,1957,12,12,null,0,0,0
+1760186188421,33042,Transaction Controller,401,,Stress Test 1-45,,false,,4333,1965,12,12,null,0,0,0
+1760186188422,1940,Log In User (POST),401,Unauthorized,Stress Test 1-45,,false,"Test failed: code expected to equal /
+
+****** received  : [[[401]]]
+
+****** comparison: [[[200]]]
+
+/",663,278,60,60,https://thinking-tester-contact-list.herokuapp.com/users/login,1939,0,832
+1760186188688,1673,Log In User (POST),401,Unauthorized,Stress Test 1-37,,false,"Test failed: code expected to equal /
+
+****** received  : [[[401]]]
+
+****** comparison: [[[200]]]
+
+/",663,278,60,60,https://thinking-tester-contact-list.herokuapp.com/users/login,1673,0,850
+1760186190362,279,Add Contact (POST),401,Unauthorized,Stress Test 1-45,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",785,576,60,60,https://thinking-tester-contact-list.herokuapp.com/contacts,279,0,0
+1760186190362,279,Add Contact (POST),401,Unauthorized,Stress Test 1-37,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",785,574,60,60,https://thinking-tester-contact-list.herokuapp.com/contacts,279,0,0
+1760186190641,277,Get Contact By ID (GET),401,Unauthorized,Stress Test 1-45,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[401]]]
+
+****** comparison: [[[200]]]
+
+/",785,355,60,60,https://thinking-tester-contact-list.herokuapp.com/contacts/,277,0,0
+1760186190641,275,Get Contact By ID (GET),401,Unauthorized,Stress Test 1-37,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[401]]]
+
+****** comparison: [[[200]]]
+
+/",785,355,60,60,https://thinking-tester-contact-list.herokuapp.com/contacts/,275,0,0
+1760186190918,266,Get Contact List (GET),401,Unauthorized,Stress Test 1-45,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[401]]]
+
+****** comparison: [[[200]]]
+
+/",797,176,60,60,https://thinking-tester-contact-list.herokuapp.com/contacts,266,0,0
+1760186190917,267,Get Contact List (GET),401,Unauthorized,Stress Test 1-37,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[401]]]
+
+****** comparison: [[[200]]]
+
+/",797,176,60,60,https://thinking-tester-contact-list.herokuapp.com/contacts,267,0,0
+1760186191184,30279,Update Contact (PUT),503,Service Unavailable,Stress Test 1-45,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[503]]]
+
+****** comparison: [[[200]]]
+
+/",1303,580,12,12,https://thinking-tester-contact-list.herokuapp.com/contacts/,30279,0,0
+1760186191184,30279,Update Contact (PUT),503,Service Unavailable,Stress Test 1-37,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[503]]]
+
+****** comparison: [[[200]]]
+
+/",1303,574,12,12,https://thinking-tester-contact-list.herokuapp.com/contacts/,30279,0,0
+1760186188854,32629,Transaction Controller,401,,Stress Test 1-32,,false,,4333,1972,10,10,null,0,0,0
+1760186188854,1480,Log In User (POST),401,Unauthorized,Stress Test 1-32,,false,"Test failed: code expected to equal /
+
+****** received  : [[[401]]]
+
+****** comparison: [[[200]]]
+
+/",663,278,60,60,https://thinking-tester-contact-list.herokuapp.com/users/login,1480,0,842
+1760186190335,305,Add Contact (POST),401,Unauthorized,Stress Test 1-32,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",785,576,60,60,https://thinking-tester-contact-list.herokuapp.com/contacts,305,0,0
+1760186190640,278,Get Contact By ID (GET),401,Unauthorized,Stress Test 1-32,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[401]]]
+
+****** comparison: [[[200]]]
+
+/",785,355,60,60,https://thinking-tester-contact-list.herokuapp.com/contacts/,278,0,0
+1760186190919,293,Get Contact List (GET),401,Unauthorized,Stress Test 1-32,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[401]]]
+
+****** comparison: [[[200]]]
+
+/",797,176,60,60,https://thinking-tester-contact-list.herokuapp.com/contacts,293,0,0
+1760186191213,30270,Update Contact (PUT),503,Service Unavailable,Stress Test 1-32,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[503]]]
+
+****** comparison: [[[200]]]
+
+/",1303,587,10,10,https://thinking-tester-contact-list.herokuapp.com/contacts/,30270,0,0
+1760186188783,32709,Transaction Controller,401,,Stress Test 1-34,,false,,4333,1956,9,9,null,0,0,0
+1760186188784,1579,Log In User (POST),401,Unauthorized,Stress Test 1-34,,false,"Test failed: code expected to equal /
+
+****** received  : [[[401]]]
+
+****** comparison: [[[200]]]
+
+/",663,278,60,60,https://thinking-tester-contact-list.herokuapp.com/users/login,1579,0,868
+1760186190363,278,Add Contact (POST),401,Unauthorized,Stress Test 1-34,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",785,572,60,60,https://thinking-tester-contact-list.herokuapp.com/contacts,278,0,0
+1760186190641,278,Get Contact By ID (GET),401,Unauthorized,Stress Test 1-34,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[401]]]
+
+****** comparison: [[[200]]]
+
+/",785,355,60,60,https://thinking-tester-contact-list.herokuapp.com/contacts/,278,0,0
+1760186190919,293,Get Contact List (GET),401,Unauthorized,Stress Test 1-34,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[401]]]
+
+****** comparison: [[[200]]]
+
+/",797,176,60,60,https://thinking-tester-contact-list.herokuapp.com/contacts,293,0,0
+1760186191213,30279,Update Contact (PUT),503,Service Unavailable,Stress Test 1-34,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[503]]]
+
+****** comparison: [[[200]]]
+
+/",1303,575,9,9,https://thinking-tester-contact-list.herokuapp.com/contacts/,30279,0,0
+1760186188521,33015,Transaction Controller,401,,Stress Test 1-42,,false,,4333,1949,8,8,null,0,0,0
+1760186188521,1937,Log In User (POST),401,Unauthorized,Stress Test 1-42,,false,"Test failed: code expected to equal /
+
+****** received  : [[[401]]]
+
+****** comparison: [[[200]]]
+
+/",663,278,60,60,https://thinking-tester-contact-list.herokuapp.com/users/login,1937,0,843
+1760186190459,266,Add Contact (POST),401,Unauthorized,Stress Test 1-42,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",785,574,60,60,https://thinking-tester-contact-list.herokuapp.com/contacts,266,0,0
+1760186190725,272,Get Contact By ID (GET),401,Unauthorized,Stress Test 1-42,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[401]]]
+
+****** comparison: [[[200]]]
+
+/",785,355,60,60,https://thinking-tester-contact-list.herokuapp.com/contacts/,272,0,0
+1760186190997,275,Get Contact List (GET),401,Unauthorized,Stress Test 1-42,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[401]]]
+
+****** comparison: [[[200]]]
+
+/",797,176,60,60,https://thinking-tester-contact-list.herokuapp.com/contacts,275,0,0
+1760186191273,30263,Update Contact (PUT),503,Service Unavailable,Stress Test 1-42,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[503]]]
+
+****** comparison: [[[200]]]
+
+/",1303,566,8,8,https://thinking-tester-contact-list.herokuapp.com/contacts/,30263,0,0
+1760186188389,33179,Transaction Controller,401,,Stress Test 1-46,,false,,4333,1943,7,7,null,0,0,0
+1760186188817,32751,Transaction Controller,401,,Stress Test 1-33,,false,,4333,1962,7,7,null,0,0,0
+1760186188389,1451,Log In User (POST),401,Unauthorized,Stress Test 1-46,,false,"Test failed: code expected to equal /
+
+****** received  : [[[401]]]
+
+****** comparison: [[[200]]]
+
+/",663,278,60,60,https://thinking-tester-contact-list.herokuapp.com/users/login,1451,0,866
+1760186188817,1546,Log In User (POST),401,Unauthorized,Stress Test 1-33,,false,"Test failed: code expected to equal /
+
+****** received  : [[[401]]]
+
+****** comparison: [[[200]]]
+
+/",663,278,60,60,https://thinking-tester-contact-list.herokuapp.com/users/login,1546,0,879
+1760186189840,854,Add Contact (POST),401,Unauthorized,Stress Test 1-46,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",785,576,60,60,https://thinking-tester-contact-list.herokuapp.com/contacts,854,0,0
+1760186190364,361,Add Contact (POST),401,Unauthorized,Stress Test 1-33,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",785,574,60,60,https://thinking-tester-contact-list.herokuapp.com/contacts,361,0,0
+1760186190694,302,Get Contact By ID (GET),401,Unauthorized,Stress Test 1-46,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[401]]]
+
+****** comparison: [[[200]]]
+
+/",785,355,60,60,https://thinking-tester-contact-list.herokuapp.com/contacts/,302,0,0
+1760186190725,272,Get Contact By ID (GET),401,Unauthorized,Stress Test 1-33,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[401]]]
+
+****** comparison: [[[200]]]
+
+/",785,355,60,60,https://thinking-tester-contact-list.herokuapp.com/contacts/,272,0,0
+1760186190997,276,Get Contact List (GET),401,Unauthorized,Stress Test 1-46,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[401]]]
+
+****** comparison: [[[200]]]
+
+/",797,176,60,60,https://thinking-tester-contact-list.herokuapp.com/contacts,276,0,0
+1760186190997,275,Get Contact List (GET),401,Unauthorized,Stress Test 1-33,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[401]]]
+
+****** comparison: [[[200]]]
+
+/",797,176,60,60,https://thinking-tester-contact-list.herokuapp.com/contacts,275,0,0
+1760186191273,30295,Update Contact (PUT),503,Service Unavailable,Stress Test 1-46,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[503]]]
+
+****** comparison: [[[200]]]
+
+/",1303,558,7,7,https://thinking-tester-contact-list.herokuapp.com/contacts/,30295,0,0
+1760186191273,30295,Update Contact (PUT),503,Service Unavailable,Stress Test 1-33,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[503]]]
+
+****** comparison: [[[200]]]
+
+/",1303,579,7,7,https://thinking-tester-contact-list.herokuapp.com/contacts/,30295,0,0
+1760186188450,33126,Transaction Controller,401,,Stress Test 1-44,,false,,4333,1973,5,5,null,0,0,0
+1760186188450,1599,Log In User (POST),401,Unauthorized,Stress Test 1-44,,false,"Test failed: code expected to equal /
+
+****** received  : [[[401]]]
+
+****** comparison: [[[200]]]
+
+/",663,278,60,60,https://thinking-tester-contact-list.herokuapp.com/users/login,1599,0,884
+1760186190049,676,Add Contact (POST),401,Unauthorized,Stress Test 1-44,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",785,574,60,60,https://thinking-tester-contact-list.herokuapp.com/contacts,676,0,0
+1760186190725,293,Get Contact By ID (GET),401,Unauthorized,Stress Test 1-44,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[401]]]
+
+****** comparison: [[[200]]]
+
+/",785,355,60,60,https://thinking-tester-contact-list.herokuapp.com/contacts/,293,0,0
+1760186191018,281,Get Contact List (GET),401,Unauthorized,Stress Test 1-44,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[401]]]
+
+****** comparison: [[[200]]]
+
+/",797,176,60,60,https://thinking-tester-contact-list.herokuapp.com/contacts,281,0,0
+1760186191300,30276,Update Contact (PUT),503,Service Unavailable,Stress Test 1-44,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[503]]]
+
+****** comparison: [[[200]]]
+
+/",1303,590,5,5,https://thinking-tester-contact-list.herokuapp.com/contacts/,30276,0,0
+1760186188888,32783,Transaction Controller,401,,Stress Test 1-31,,false,,4333,1952,4,4,null,0,0,0
+1760186188889,1649,Log In User (POST),401,Unauthorized,Stress Test 1-31,,false,"Test failed: code expected to equal /
+
+****** received  : [[[401]]]
+
+****** comparison: [[[200]]]
+
+/",663,278,60,60,https://thinking-tester-contact-list.herokuapp.com/users/login,1649,0,875
+1760186190538,282,Add Contact (POST),401,Unauthorized,Stress Test 1-31,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",785,576,60,60,https://thinking-tester-contact-list.herokuapp.com/contacts,282,0,0
+1760186190820,286,Get Contact By ID (GET),401,Unauthorized,Stress Test 1-31,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[401]]]
+
+****** comparison: [[[200]]]
+
+/",785,355,60,60,https://thinking-tester-contact-list.herokuapp.com/contacts/,286,0,0
+1760186191106,293,Get Contact List (GET),401,Unauthorized,Stress Test 1-31,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[401]]]
+
+****** comparison: [[[200]]]
+
+/",797,176,60,60,https://thinking-tester-contact-list.herokuapp.com/contacts,293,0,0
+1760186191400,30271,Update Contact (PUT),503,Service Unavailable,Stress Test 1-31,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[503]]]
+
+****** comparison: [[[200]]]
+
+/",1303,567,4,4,https://thinking-tester-contact-list.herokuapp.com/contacts/,30271,0,0
+1760186188754,33070,Transaction Controller,401,,Stress Test 1-35,,false,,4345,1947,3,3,null,0,0,0
+1760186188754,1971,Log In User (POST),401,Unauthorized,Stress Test 1-35,,false,"Test failed: code expected to equal /
+
+****** received  : [[[401]]]
+
+****** comparison: [[[200]]]
+
+/",663,278,60,60,https://thinking-tester-contact-list.herokuapp.com/users/login,1971,0,830
+1760186190725,272,Add Contact (POST),401,Unauthorized,Stress Test 1-35,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",785,576,60,60,https://thinking-tester-contact-list.herokuapp.com/contacts,272,0,0
+1760186190997,275,Get Contact By ID (GET),401,Unauthorized,Stress Test 1-35,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[401]]]
+
+****** comparison: [[[200]]]
+
+/",797,355,60,60,https://thinking-tester-contact-list.herokuapp.com/contacts/,275,0,0
+1760186191273,287,Get Contact List (GET),401,Unauthorized,Stress Test 1-35,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[401]]]
+
+****** comparison: [[[200]]]
+
+/",797,176,60,60,https://thinking-tester-contact-list.herokuapp.com/contacts,287,0,0
+1760186191560,30264,Update Contact (PUT),503,Service Unavailable,Stress Test 1-35,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[503]]]
+
+****** comparison: [[[200]]]
+
+/",1303,562,3,3,https://thinking-tester-contact-list.herokuapp.com/contacts/,30264,0,0
+1760186190256,32449,Transaction Controller,401,,Stress Test 1-15,,false,,4345,1955,2,2,null,0,0,0
+1760186190257,1254,Log In User (POST),401,Unauthorized,Stress Test 1-15,,false,"Test failed: code expected to equal /
+
+****** received  : [[[401]]]
+
+****** comparison: [[[200]]]
+
+/",675,278,60,60,https://thinking-tester-contact-list.herokuapp.com/users/login,1254,0,849
+1760186191511,303,Add Contact (POST),401,Unauthorized,Stress Test 1-15,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",797,576,60,60,https://thinking-tester-contact-list.herokuapp.com/contacts,303,0,0
+1760186191815,267,Get Contact By ID (GET),401,Unauthorized,Stress Test 1-15,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[401]]]
+
+****** comparison: [[[200]]]
+
+/",797,355,59,59,https://thinking-tester-contact-list.herokuapp.com/contacts/,267,0,0
+1760186192082,288,Get Contact List (GET),401,Unauthorized,Stress Test 1-15,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[401]]]
+
+****** comparison: [[[200]]]
+
+/",785,176,56,56,https://thinking-tester-contact-list.herokuapp.com/contacts,288,0,0
+1760186192371,30334,Update Contact (PUT),503,Service Unavailable,Stress Test 1-15,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[503]]]
+
+****** comparison: [[[200]]]
+
+/",1291,570,2,2,https://thinking-tester-contact-list.herokuapp.com/contacts/,30334,0,0
+1760186190753,32396,Transaction Controller,401,,Stress Test 1-11,,false,,4317,1964,1,1,null,0,0,0
+1760186190754,1245,Log In User (POST),401,Unauthorized,Stress Test 1-11,,false,"Test failed: code expected to equal /
+
+****** received  : [[[401]]]
+
+****** comparison: [[[200]]]
+
+/",675,278,60,60,https://thinking-tester-contact-list.herokuapp.com/users/login,1245,0,885
+1760186191999,300,Add Contact (POST),401,Unauthorized,Stress Test 1-11,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",785,576,57,57,https://thinking-tester-contact-list.herokuapp.com/contacts,300,0,0
+1760186192300,297,Get Contact By ID (GET),401,Unauthorized,Stress Test 1-11,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[401]]]
+
+****** comparison: [[[200]]]
+
+/",785,355,54,54,https://thinking-tester-contact-list.herokuapp.com/contacts/,297,0,0
+1760186192597,280,Get Contact List (GET),401,Unauthorized,Stress Test 1-11,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[401]]]
+
+****** comparison: [[[200]]]
+
+/",785,176,53,53,https://thinking-tester-contact-list.herokuapp.com/contacts,280,0,0
+1760186192878,30271,Update Contact (PUT),503,Service Unavailable,Stress Test 1-11,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[503]]]
+
+****** comparison: [[[200]]]
+
+/",1287,579,1,1,https://thinking-tester-contact-list.herokuapp.com/contacts/,30271,0,0
